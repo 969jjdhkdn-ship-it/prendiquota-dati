@@ -1,0 +1,56 @@
+name: Dati GFS da NOAA
+
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+    inputs:
+      forza:
+        description: 'Riscarica anche se il run è già presente (scrivi si)'
+        required: false
+        default: 'no'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gefs
+  cancel-in-progress: false
+
+jobs:
+  gefs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa i programmi per leggere i file NOAA
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy pygrib || {
+            sudo apt-get update -qq && sudo apt-get install -y -qq libeccodes-dev
+            python -m pip install numpy pygrib
+          }
+      - name: Recupera i dati già pubblicati
+        run: |
+          mkdir uscita-gefs
+          cd uscita-gefs
+          git init -q -b dati-gefs
+          git config user.name "gefs-bot"
+          git config user.email "gefs-bot@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git fetch --depth 1 origin dati-gefs; then git checkout -q -B dati-gefs FETCH_HEAD; fi
+      - name: Scarica l'ultimo run da NOAA
+        run: |
+          if [ "${{ github.event.inputs.forza }}" = "si" ]; then python scarica_gefs.py uscita-gefs --forza; else python scarica_gefs.py uscita-gefs; fi
+      - name: Pubblica
+        run: |
+          cd uscita-gefs
+          git add -A
+          if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
+          # un solo commit: la cronologia non si accumula e il deposito resta leggero
+          git checkout -q --orphan nuovo
+          git commit -qm "Dati GFS da NOAA"
+          git push -f origin nuovo:dati-gefs
