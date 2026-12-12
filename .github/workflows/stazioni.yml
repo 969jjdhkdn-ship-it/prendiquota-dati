@@ -2,12 +2,13 @@ name: Raccogli stazioni meteo
 
 on:
   schedule:
-    - cron: '*/20 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# se parte un nuovo giro, quello vecchio si ferma: ce n'è sempre uno solo
 concurrency:
   group: stazioni
   cancel-in-progress: true
@@ -15,22 +16,27 @@ concurrency:
 jobs:
   raccogli:
     runs-on: ubuntu-latest
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Raccogli i dati
-        run: python raccogli_stazioni.py
-      - name: Pubblica sul ramo dati-live (senza storia)
+      - name: Raccogli i dati ogni 10 minuti per circa 50 minuti
         run: |
-          mkdir /tmp/out
-          cp stazioni.json /tmp/out/
-          cd /tmp/out
-          git init -q -b dati-live
-          git config user.name "stazioni-bot"
-          git config user.email "stazioni-bot@users.noreply.github.com"
-          git add stazioni.json
-          git commit -qm "Osservazioni"
-          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
-          git push -f origin dati-live
+          git config --global user.name "stazioni-bot"
+          git config --global user.email "stazioni-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            python raccogli_stazioni.py || echo "raccolta fallita, riprovo al prossimo giro"
+            if [ -s stazioni.json ]; then
+              rm -rf /tmp/out && mkdir /tmp/out
+              cp stazioni.json /tmp/out/
+              ( cd /tmp/out
+                git init -q -b dati-live
+                git add stazioni.json
+                git commit -qm "Osservazioni"
+                git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+                git push -f origin dati-live ) || echo "pubblicazione fallita"
+            fi
+            [ "$i" = "5" ] || sleep 600
+          done
