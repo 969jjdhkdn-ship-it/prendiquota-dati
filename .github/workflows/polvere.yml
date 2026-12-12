@@ -1,0 +1,41 @@
+name: Polvere in quota (CAMS)
+
+on:
+  schedule:
+    - cron: '35 11,23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: polvere
+  cancel-in-progress: false
+
+jobs:
+  polvere:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa i pacchetti
+        run: pip install cdsapi netCDF4 numpy
+      - name: Scarica e prepara i dati di Copernicus
+        env:
+          ADS_KEY: ${{ secrets.ADS_KEY }}
+        run: python scarica_polvere.py
+      - name: Pubblica sul ramo dati-polvere
+        run: |
+          mkdir /tmp/out
+          cp polvere.json /tmp/out/
+          cd /tmp/out
+          git init -q -b dati-polvere
+          git config user.name "polvere-bot"
+          git config user.email "polvere-bot@users.noreply.github.com"
+          git add polvere.json
+          git commit -qm "Polvere in quota"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin dati-polvere
