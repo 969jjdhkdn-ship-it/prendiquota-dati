@@ -1,0 +1,31 @@
+name: Media del periodo a 850 hPa
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scarica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scarica la media 1991-2020
+        run: python scarica_clima850.py
+      - name: Pubblica sul ramo dati-clima
+        run: |
+          mkdir /tmp/out
+          cp clima850.json /tmp/out/
+          cd /tmp/out
+          git init -q -b dati-clima
+          git config user.name "clima-bot"
+          git config user.email "clima-bot@users.noreply.github.com"
+          git add clima850.json
+          git commit -qm "Media 1991-2020 a 850 hPa"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin dati-clima
