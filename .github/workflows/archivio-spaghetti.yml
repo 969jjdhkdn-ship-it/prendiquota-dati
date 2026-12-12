@@ -1,0 +1,41 @@
+name: Archivio spaghetti
+
+on:
+  schedule:
+    - cron: '25 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archivio-spaghetti
+  cancel-in-progress: false
+
+jobs:
+  archivia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recupera l'archivio esistente
+        run: |
+          mkdir archivio
+          cd archivio
+          git init -q -b dati-archivio
+          git config user.name "archivio-bot"
+          git config user.email "archivio-bot@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git fetch --depth 1 origin dati-archivio; then git checkout -q -B dati-archivio FETCH_HEAD; fi
+      - name: Salva i nuovi run
+        run: python archivia_spaghetti.py archivio
+      - name: Pubblica l'archivio
+        run: |
+          cd archivio
+          git add -A
+          if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
+          git commit -qm "Archivio spaghetti"
+          git push origin dati-archivio
