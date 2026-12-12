@@ -1,0 +1,35 @@
+name: Stazioni ilmeteo.it
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ilmeteo
+  cancel-in-progress: false
+
+jobs:
+  ilmeteo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Leggi le stazioni
+        run: python raccogli_ilmeteo.py uscita-ilmeteo
+      - name: Pubblica
+        run: |
+          cd uscita-ilmeteo
+          git init -q -b nuovo
+          git config user.name "ilmeteo-bot"
+          git config user.email "ilmeteo-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Stazioni ilmeteo.it"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin nuovo:dati-ilmeteo
