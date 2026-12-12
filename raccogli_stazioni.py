@@ -177,11 +177,12 @@ def candidati():
 
 
 def riconosci():
-    """Trova da sola i due dataset giusti guardando i nomi delle colonne."""
+    """Trova da sola i dataset giusti guardando i nomi delle colonne.
+    Se ci sono più dataset di misure (per esempio uno aggiornato in tempo reale e archivi più vecchi)
+    sceglie quello con il dato più recente."""
     misure = sensori = None
+    trovati = []
     for idd, nome in candidati():
-        if misure and sensori:
-            break
         try:
             righe = soda(idd, {"$limit": 2})
         except Exception as e:  # noqa
@@ -189,12 +190,21 @@ def riconosci():
         if not righe:
             continue
         k = set(righe[0].keys())
-        if {"idsensore", "valore", "data"} <= k and not misure:
-            misure = idd
-            print("  misure: %s (%s) colonne %s" % (idd, nome, sorted(k)))
+        if {"idsensore", "valore", "data"} <= k:
+            try:
+                ultimo = soda(idd, {"$order": "data DESC", "$limit": 1})
+                ultima_data = (ultimo[0].get("data") or "")[:19] if ultimo else ""
+            except Exception as e:  # noqa
+                ultima_data = ""
+            print("  candidato misure: %s (%s) dato più recente: %s" % (idd, nome, ultima_data or "?"))
+            trovati.append((ultima_data, idd, nome, sorted(k)))
         elif "idsensore" in k and "tipologia" in k and (("lat" in k) or ("lng" in k)) and not sensori:
             sensori = idd
             print("  sensori: %s (%s) colonne %s" % (idd, nome, sorted(k)))
+    if trovati:
+        trovati.sort(reverse=True)
+        ultima_data, misure, nome, k = trovati[0]
+        print("  misure scelte: %s (%s), dato più recente %s, colonne %s" % (misure, nome, ultima_data, k))
     return misure, sensori
 
 
