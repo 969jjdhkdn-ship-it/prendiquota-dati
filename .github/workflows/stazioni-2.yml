@@ -1,0 +1,50 @@
+name: Raccogli stazioni meteo
+
+# Un lavoro lungo (circa 55 minuti) che raccoglie le stazioni ogni 5 minuti e
+# alla fine rilancia se stesso: non dipende dagli orari di GitHub, che spesso
+# salta o ritarda i lavori programmati.
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: stazioni
+  cancel-in-progress: false
+
+jobs:
+  raccogli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Raccogli i dati ogni 5 minuti per circa 55 minuti
+        run: |
+          git config --global user.name "stazioni-bot"
+          git config --global user.email "stazioni-bot@users.noreply.github.com"
+          for i in $(seq 1 10); do
+            python raccogli_stazioni.py || echo "raccolta fallita, riprovo al prossimo giro"
+            if [ -s stazioni.json ]; then
+              rm -rf /tmp/out && mkdir /tmp/out
+              cp stazioni.json /tmp/out/
+              ( cd /tmp/out
+                git init -q -b dati-live
+                git add stazioni.json
+                git commit -qm "Osservazioni"
+                git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+                git push -f -q origin dati-live ) || echo "pubblicazione fallita"
+            fi
+            [ "$i" = "10" ] || sleep 290
+          done
+      - name: Rilancia il prossimo giro
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run stazioni.yml --repo "${{ github.repository }}" || echo "rilancio non riuscito, ci pensa il programma orario"

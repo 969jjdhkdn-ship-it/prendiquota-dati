@@ -1,0 +1,45 @@
+name: Stazioni ilmeteo.it
+
+# Un lavoro lungo (circa 55 minuti) che legge le stazioni ogni 15 minuti e
+# alla fine rilancia se stesso: non dipende dagli orari di GitHub.
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ilmeteo
+  cancel-in-progress: false
+
+jobs:
+  ilmeteo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Leggi le stazioni ogni 15 minuti per circa 55 minuti
+        run: |
+          git config --global user.name "ilmeteo-bot"
+          git config --global user.email "ilmeteo-bot@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            rm -rf uscita-ilmeteo
+            python raccogli_ilmeteo.py uscita-ilmeteo || echo "lettura fallita, riprovo al prossimo giro"
+            if [ -d uscita-ilmeteo ] && [ -n "$(ls -A uscita-ilmeteo 2>/dev/null)" ]; then
+              ( cd uscita-ilmeteo && rm -rf .git && git init -q -b nuovo && git add -A && git commit -qm "Stazioni ilmeteo.it" \
+                && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" \
+                && git push -f -q origin nuovo:dati-ilmeteo ) || echo "pubblicazione fallita"
+            fi
+            [ "$i" = "4" ] || sleep 870
+          done
+      - name: Rilancia il prossimo giro
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ilmeteo.yml --repo "${{ github.repository }}" || echo "rilancio non riuscito, ci pensa il programma orario"
