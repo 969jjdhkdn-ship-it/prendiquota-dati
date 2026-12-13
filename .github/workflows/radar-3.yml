@@ -1,0 +1,60 @@
+name: Radar MeteoSvizzera
+
+# Un solo lavoro lungo (circa 55 minuti) che aggiorna il radar ogni 3 minuti,
+# e alla fine rilancia se stesso: cosi' non dipende dagli orari di GitHub,
+# che spesso salta o ritarda i lavori programmati.
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa i programmi
+        run: python -m pip install numpy scipy pillow h5py
+      - name: Aggiorna il radar ogni 3 minuti per circa 55 minuti
+        run: |
+          export PYTHONUNBUFFERED=1
+          git config --global user.name "radar-bot"
+          git config --global user.email "radar-bot@users.noreply.github.com"
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          for i in $(seq 1 17); do
+            echo "=== giro $i alle $(date -u +%H:%M) UTC ===" | tee -a tutto.txt
+            rm -rf uscita-radar
+            python radar_ch.py uscita-radar 2>&1 | tee registro.txt | tee -a tutto.txt | tail -n 3
+            if [ -f uscita-radar/radar/meta.json ]; then
+              ( cd uscita-radar && rm -rf .git && git init -q -b nuovo && git add -A && git commit -qm "Radar MeteoSvizzera" \
+                && git remote add origin "$URL" && git push -f -q origin nuovo:dati-radar ) || echo "pubblicazione fallita"
+            fi
+            [ "$i" = "17" ] || sleep 180
+          done
+      - name: Salva il registro
+        if: always()
+        run: |
+          mkdir -p reg && tail -n 400 tutto.txt > reg/registro.txt 2>/dev/null || echo "nessun registro" > reg/registro.txt
+          cd reg
+          git init -q -b nuovo
+          git add -A
+          git commit -qm "Registro radar"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin nuovo:log-radar
+      - name: Rilancia il prossimo giro
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run radar.yml --repo "${{ github.repository }}" || echo "rilancio non riuscito, ci pensa il programma orario"
