@@ -1,0 +1,49 @@
+name: Cartine ICON-D2
+
+on:
+  schedule:
+    - cron: '25,55 * * * *'
+  workflow_dispatch:
+    inputs:
+      forza:
+        description: 'Ridisegna anche se il run è già pubblicato (scrivi si)'
+        required: false
+        default: 'no'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: icond2
+  cancel-in-progress: false
+
+jobs:
+  icond2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa i programmi
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy scipy pillow matplotlib pygrib || {
+            sudo apt-get update -qq && sudo apt-get install -y -qq libeccodes-dev
+            python -m pip install numpy scipy pillow matplotlib pygrib
+          }
+      - name: Disegna le cartine dell'ultimo run
+        run: |
+          if [ "${{ github.event.inputs.forza }}" = "si" ]; then python mappe_icond2.py uscita-icond2 --forza; else python mappe_icond2.py uscita-icond2; fi
+      - name: Pubblica
+        run: |
+          if [ -f uscita-icond2/NIENTE ]; then echo "Run già pubblicato: niente da fare"; exit 0; fi
+          cd uscita-icond2
+          git init -q -b nuovo
+          git config user.name "icond2-bot"
+          git config user.email "icond2-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Cartine ICON-D2"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin nuovo:dati-icond2
