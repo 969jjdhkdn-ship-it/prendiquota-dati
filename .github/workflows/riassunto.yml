@@ -1,0 +1,56 @@
+name: Riassunto automatico 24 ore (ICON-D2)
+
+on:
+  schedule:
+    - cron: '40 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: riassunto
+  cancel-in-progress: false
+
+jobs:
+  scrivi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa i programmi
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy scipy pillow matplotlib pygrib || {
+            sudo apt-get update -qq && sudo apt-get install -y -qq libeccodes-dev
+            python -m pip install numpy scipy pillow matplotlib pygrib
+          }
+      - name: Scrivi il riassunto
+        run: |
+          export PYTHONUNBUFFERED=1
+          python riassunto_24h.py uscita-riassunto 2>&1 | tee registro.txt
+      - name: Pubblica sul ramo dati-riassunto (senza storia)
+        run: |
+          cd uscita-riassunto
+          git init -q -b dati-riassunto
+          git config user.name "riassunto-bot"
+          git config user.email "riassunto-bot@users.noreply.github.com"
+          git add riassunto.json
+          git commit -qm "Riassunto 24 ore"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin dati-riassunto
+      - name: Salva il registro
+        if: always()
+        run: |
+          mkdir -p reg && cp registro.txt reg/registro.txt 2>/dev/null || echo "nessun registro" > reg/registro.txt
+          cd reg
+          git init -q -b nuovo
+          git config user.name "riassunto-bot"
+          git config user.email "riassunto-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Registro riassunto"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin nuovo:log-riassunto
