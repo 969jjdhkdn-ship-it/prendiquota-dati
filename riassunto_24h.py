@@ -1,0 +1,251 @@
+#!/usr/bin/env python3
+"""Prendi Quota - riassunto automatico delle prossime 24 ore sul Nord Italia.
+
+Nessuna intelligenza artificiale e nessuna chiave: legge i numeri del modello ICON-D2 (DWD, dati aperti)
+e li trasforma in 2-4 righe con regole fisse (soglie e frasi). Scrive CARTELLA/riassunto.json.
+
+Uso: python riassunto_24h.py CARTELLA_USCITA
+"""
+import json, os, sys
+from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
+
+import numpy as np
+
+ROMA = ZoneInfo('Europe/Rome')
+GIORNI = ['lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato', 'domenica']
+
+
+# ------------------------------------------------------------------ testo (regole)
+def fascia(h):
+    if h < 6: return 'nella notte'
+    if h < 12: return 'in mattinata'
+    if h < 15: return 'verso mezzogiorno'
+    if h < 19: return 'nel pomeriggio'
+    if h < 23: return 'in serata'
+    return 'nella notte'
+
+
+def elenca(v):
+    v = list(v)
+    if len(v) <= 1: return ''.join(v)
+    return ', '.join(v[:-1]) + ' e ' + v[-1]
+
+
+def intensita(mm):
+    if mm < 5: return 'deboli'
+    if mm < 20: return 'moderate'
+    if mm < 50: return 'abbondanti'
+    return 'molto abbondanti'
+
+
+def componi(d):
+    """d: dizionario di numeri gia' calcolati (vedi calcola). Restituisce la lista di righe di testo."""
+    righe = []
+    # --- pioggia
+    p = d.get('pioggia')
+    if p:
+        fr = p['frazione']
+        if fr < 0.03:
+            righe.append('Tempo in prevalenza asciutto sul Nord Italia, senza precipitazioni significative.')
+        else:
+            reg = p['regioni']  # [(nome, media, p95)]
+            forti = [r for r in reg if r[1] >= 1.0 or r[3] >= 0.25]
+            forti.sort(key=lambda r: -r[1])
+            mx = max(r[2] for r in reg)
+            if forti:
+                nomi = elenca([r[0] for r in forti[:4]])
+                t = 'Precipitazioni %s su %s' % (intensita(mx), nomi)
+            else:
+                t = 'Qualche piovasco isolato sul Nord Italia'
+            if p.get('picco') is not None:
+                t += ', più probabili %s' % fascia(p['picco'])
+            t += ' (punte fino a %d mm in 24 ore)' % round(p['massimo']) if p['massimo'] >= 10 else ''
+            t += '.'
+            if p.get('neve'):
+                t += ' Sopra i %d m circa la precipitazione cade come neve.' % p['neve']
+            righe.append(t)
+    # --- temperatura
+    t = d.get('temp')
+    if t:
+        delta = t['fine'] - t['inizio']
+        if delta >= 2: tr = 'in aumento'
+        elif delta <= -2: tr = 'in calo'
+        else: tr = 'stabili'
+        s = 'Temperature %s: minime attorno a %d °C (%s), massime fino a %d °C (%s)' % (
+            tr, round(t['min']), t['min_c'], round(t['max']), t['max_c'])
+        righe.append(s + '.')
+    # --- vento
+    w = d.get('vento')
+    if w:
+        g = w['raffica']
+        if g >= 90: s = 'Vento molto forte, con raffiche fino a %d km/h (%s)' % (g, w['citta'])
+        elif g >= 60: s = 'Vento forte, con raffiche fino a %d km/h (%s)' % (g, w['citta'])
+        elif g >= 40: s = 'Vento moderato, con raffiche fino a %d km/h (%s)' % (g, w['citta'])
+        else: s = 'Vento debole, raffiche al massimo di %d km/h' % g
+        if w.get('picco') is not None and g >= 40:
+            s += ', più intense %s' % fascia(w['picco'])
+        righe.append(s + '.')
+    # --- zero termico
+    z = d.get('zero')
+    if z:
+        a, b = z['inizio'], z['fine']
+        if max(a, b) < 300:
+            s = 'Zero termico vicino al suolo: neve fino a quote molto basse'
+        else:
+            s = 'Zero termico attorno a %d m' % (round(a / 100) * 100)
+            if abs(b - a) >= 300:
+                s += ', %s verso i %d m' % ('in salita' if b > a else 'in discesa', round(b / 100) * 100)
+        righe.append(s + '.')
+    return righe
+
+
+# ------------------------------------------------------------------ calcolo dai campi del modello
+def calcola(c, passi, lat, lon, ore_loc):
+    """c: {'tp': {passo: 2D}, 't2': {...}, 'raff': {...}, 'zero': {...}}; passi: lista di passi (ore dal run); ore_loc: ora locale di ogni passo."""
+    from mappe_icond2 import REGIONI, CITTA
+    d = {}
+    LA, LO = np.meshgrid(lat, lon, indexing='ij')
+    nord = REGIONI['nord'][1]
+    mnord = (LO >= nord[0]) & (LO <= nord[1]) & (LA >= nord[2]) & (LA <= nord[3])
+
+    def idx(la, lo):
+        return int(np.abs(lat - la).argmin()), int(np.abs(lon - lo).argmin())
+    pt = [(n, idx(la, lo)) for n, la, lo in CITTA]
+
+    # pioggia: TOT_PREC e' cumulata dall'inizio del run
+    if c.get('tp'):
+        p0, p1 = passi[0], passi[-1]
+        tot = np.nan_to_num(c['tp'][p1] - c['tp'][p0], nan=0.0)
+        tot[tot < 0] = 0
+        base = mnord & np.isfinite(c['tp'][p1])
+        fr = float((tot[base] >= 1.0).mean()) if base.any() else 0.0
+        reg = []
+        for k, (nome, (a, b, la0, la1)) in REGIONI.items():
+            if k == 'nord': continue
+            m = (LO >= a) & (LO <= b) & (LA >= la0) & (LA <= la1) & base
+            if m.any():
+                reg.append((nome, float(tot[m].mean()), float(np.percentile(tot[m], 95)), float((tot[m] >= 1).mean())))
+        bins = []
+        for i in range(len(passi) - 1):
+            x = np.nan_to_num(c['tp'][passi[i + 1]] - c['tp'][passi[i]], nan=0.0)
+            x[x < 0] = 0
+            bins.append(float(x[base].mean()) if base.any() else 0.0)
+        picco = None
+        if bins and max(bins) > 0.05 and fr >= 0.03:
+            i = int(np.argmax(bins))
+            picco = (ore_loc[i] + ore_loc[i + 1]) / 2 % 24
+        d['pioggia'] = {'frazione': fr,
+                        'regioni': reg,
+                        'massimo': float(np.percentile(tot[base], 99.5)) if base.any() else 0.0,
+                        'picco': picco}
+        if c.get('zero') and fr >= 0.03:
+            zz = np.nanmedian(c['zero'][passi[len(passi) // 2]][mnord])
+            if np.isfinite(zz) and zz < 1500:
+                d['pioggia']['neve'] = int(round(max(zz - 300, 0) / 100) * 100)
+    # temperatura sulle citta' (pianura e fondovalle)
+    if c.get('t2'):
+        serie = {n: [float(c['t2'][s][i, j]) - 273.15 for s in passi] for n, (i, j) in pt}
+        serie = {n: v for n, v in serie.items() if np.all(np.isfinite(v))}
+        if serie:
+            mn = min(serie, key=lambda n: min(serie[n]))
+            mx = max(serie, key=lambda n: max(serie[n]))
+            medie0 = float(np.mean([v[0] for v in serie.values()]))
+            medie1 = float(np.mean([v[-1] for v in serie.values()]))
+            d['temp'] = {'min': min(serie[mn]), 'min_c': mn, 'max': max(serie[mx]), 'max_c': mx,
+                         'inizio': medie0, 'fine': medie1}
+    # vento: raffiche massime sulle citta'
+    if c.get('raff'):
+        best, bc, bs = 0.0, None, None
+        for s in passi[1:]:
+            for n, (i, j) in pt:
+                v = float(c['raff'][s][i, j]) * 3.6
+                if np.isfinite(v) and v > best:
+                    best, bc, bs = v, n, s
+        if bc:
+            k = passi.index(bs)
+            ora = (ore_loc[k - 1] + ore_loc[k]) / 2 % 24
+            d['vento'] = {'raffica': int(round(best / 5) * 5), 'citta': bc, 'picco': ora}
+    if c.get('zero'):
+        z0 = np.nanmedian(c['zero'][passi[0]][mnord])
+        z1 = np.nanmedian(c['zero'][passi[-1]][mnord])
+        if np.isfinite(z0) and np.isfinite(z1):
+            d['zero'] = {'inizio': float(z0), 'fine': float(z1)}
+    return d
+
+
+# ------------------------------------------------------------------ scarico
+def main():
+    out = sys.argv[1] if len(sys.argv) > 1 else 'uscita-riassunto'
+    os.makedirs(out, exist_ok=True)
+    import mappe_icond2 as M
+    base = M.BASE
+    var = {'tp': base + 'TOT_PREC/r/', 't2': base + 'T_2M/r/', 'raff': base + 'VMAX_10M/r/', 'zero': base + 'HZEROCL/r/'}
+    elenchi = {k: M.run_elenco(u) for k, u in var.items()}
+    comuni = set(elenchi['tp']) & set(elenchi['t2'])
+    if not comuni:
+        sys.exit('nessun run comune trovato')
+    adesso = datetime.now(timezone.utc)
+    run = None
+    for r in sorted(comuni, reverse=True):
+        rd = datetime.strptime(r, '%Y%m%d%H').replace(tzinfo=timezone.utc)
+        s0 = int(round((adesso - rd).total_seconds() / 3600 / 3.0)) * 3
+        s0 = max(0, min(s0, 24))
+        passi = list(range(s0, s0 + 25, 3))
+        ok = True
+        for k in ('tp', 't2'):
+            f = set(M.elenco(elenchi[k][r]))
+            if any(M.nome_passo(h) not in f for h in passi):
+                ok = False
+        if ok:
+            run, run_dt = r, rd
+            break
+    if not run:
+        sys.exit('nessun run completo')
+    print('run', run, 'passi', passi)
+    campi = {}
+    for k in var:
+        if run not in elenchi[k]:
+            continue
+        try:
+            f = set(M.elenco(elenchi[k][run]))
+        except Exception as e:  # noqa
+            print(k, 'non leggibile', e); continue
+        ps = passi if k != 'raff' else passi
+        need = [h for h in ps if h > 0] if k in ('raff', 'tp') else ps
+        if any(M.nome_passo(h) not in f for h in need):
+            print(k, 'incompleto, salto'); continue
+        campi[k] = {}
+        try:
+            for h in ps:
+                if k in ('raff', 'tp') and h == 0:
+                    continue
+                la, lo, v = M.leggi_grib(elenchi[k][run] + M.nome_passo(h))
+                campi[k][h] = v
+        except Exception as e:  # noqa
+            print(k, 'errore', e); campi.pop(k, None)
+    if 'tp' in campi and 0 in passi:  # all'inizio del run la pioggia accumulata e' zero
+        campi['tp'][0] = np.zeros_like(campi['tp'][passi[1]])
+    ore_loc = [(run_dt + timedelta(hours=h)).astimezone(ROMA).hour + (run_dt + timedelta(hours=h)).astimezone(ROMA).minute / 60 for h in passi]
+    # le ore locali devono crescere: le porto in scala continua
+    cont, prev, add = [], None, 0
+    for h in ore_loc:
+        if prev is not None and h + add < prev:
+            add += 24
+        cont.append(h + add); prev = cont[-1]
+    d = calcola(campi, passi, la, lo, cont)
+    righe = componi(d)
+    t0 = (run_dt + timedelta(hours=passi[0])).astimezone(ROMA)
+    t1 = (run_dt + timedelta(hours=passi[-1])).astimezone(ROMA)
+    ris = {'emesso': adesso.strftime('%Y-%m-%dT%H:%MZ'), 'run': run,
+           'da': t0.strftime('%Y-%m-%dT%H:%M'), 'a': t1.strftime('%Y-%m-%dT%H:%M'),
+           'da_txt': '%s %d %02d:00' % (GIORNI[t0.weekday()], t0.day, t0.hour),
+           'a_txt': '%s %d %02d:00' % (GIORNI[t1.weekday()], t1.day, t1.hour),
+           'righe': righe, 'fonte': 'DWD ICON-D2'}
+    with open(os.path.join(out, 'riassunto.json'), 'w', encoding='utf-8') as f:
+        json.dump(ris, f, ensure_ascii=False)
+    print(json.dumps(ris, ensure_ascii=False, indent=1))
+
+
+if __name__ == '__main__':
+    main()
