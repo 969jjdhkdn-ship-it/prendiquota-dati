@@ -1,0 +1,32 @@
+{
+  "titolo": "Peggioramento: arriva la pioggia!!!",
+  "emesso": "2026-12-16T19:35:00+01:00",
+  "scade_ore": 48,
+  "firma": "Prendi Quota",
+  "righe": [
+    "Un fronte di origine atlantica si avvicina all'Italia e, nelle prossime 48-72 ore, richiamerà dai quadranti occidentali un flusso umido verso il Nord. Ne nascerà una perturbazione organizzata, con precipitazioni diffuse e in più fasi, capace di scaricare parecchi millimetri di pioggia su gran parte del Settentrione.",
+    "Il peggioramento sarà caratterizzato da correnti da sud, il classico ostro pieno, che spingono aria umida mediterranea contro i rilievi: è la configurazione che favorisce gli accumuli maggiori sui versanti esposti, in particolare sulla Liguria e sulle prime Alpi e Prealpi. Le prime piogge sono attese già da questa sera sulla Liguria; tra giovedì 17 pomeriggio e sera il maltempo si estende a Lombardia, Triveneto ed Emilia, mentre su Piemonte occidentale e Cuneese i fenomeni arrivano più tardi, tra giovedì sera e venerdì. Fase più intensa tra giovedì sera e venerdì 18, con miglioramento graduale da venerdì sera e sabato 19.",
+    "Quantità totali orientative fino a sabato sera: in Liguria 100-150 mm sul Genovese, con picchi che localmente potrebbero superare i 200 mm sui rilievi esposti a sud; in Lombardia e sulle Alpi centrali in genere 40-60 mm, con punte tra 70 e 80 mm in alcune zone; tra Trentino e Veneto occidentale 20-55 mm; in Piemonte e Valle d'Aosta 10-30 mm, con valori più alti verso i confini; in Emilia-Romagna quantitativi modesti, in genere sotto i 15 mm.",
+    "Non sarà un episodio di neve da pieno inverno, ma uno scenario più da tardo autunno: l'aria in ingresso è piuttosto mite e lo zero termico si porterà indicativamente tra 1200 e 1800 metri, a seconda della zona e dei momenti. La quota neve sarà generalmente compresa tra 1500 e 1800 metri sui rilievi esposti, con valori più bassi nelle valli interne e nelle Alpi occidentali, dove può scendere attorno a 1200-1400 metri.",
+    "L'eccezione è il Cuneese, dove l'aria più fredda tende a ristagnare nei bassi strati. La zona di Cuneo potrebbe vedere fiocchi attorno a 400-500 metri, localmente forse fin dentro la città, se si instaurasse l'isotermia: la pioggia, evaporando, raffredda lo strato d'aria sotto la nuvola e abbassa la quota neve. Lo stesso meccanismo può permettere nevicate un po' più in basso anche in alcune valli.",
+    "È una situazione complessa: i modelli concordano sul quadro generale ma differiscono sull'esatta posizione dei massimi, e le quantità possono cambiare anche sensibilmente nei prossimi aggiornamenti (a Genova, per esempio, le stime vanno da meno di 90 a quasi 150 mm). Per allerte e decisioni operative fate riferimento ai bollettini ufficiali di Protezione Civile e ARPA."
+  ],
+  "immagini": [
+    {
+      "modello": "icond2",
+      "tipo": "pioggia",
+      "reg": "nord",
+      "passo": 48,
+      "didascalia": "Pioggia accumulata fino a +48 h"
+    },
+    {
+      "modello": "icch2",
+      "tipo": "pioggia",
+      "reg": "nord",
+      "passo": 72,
+      "didascalia": "Pioggia accumulata fino a +72 h"
+    }
+  ],
+  "nota": "Stime ricavate dal confronto tra i modelli ICON-D2, ICON-EU, ECMWF IFS, GFS e ARPEGE (dati Open-Meteo, CC BY 4.0), totali dalla sera di mercoledì 16 a sabato 19 dicembre. Sono previsioni di modello, non misure.",
+  "sigla": "Bollettino prossime 48-72 ore"
+}
