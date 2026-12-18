@@ -1,0 +1,63 @@
+# Controllo automatico dei dati: ogni ora guarda quando e' stato aggiornato l'ultima volta ogni ramo di dati.
+# Se uno e' troppo vecchio, questa esecuzione risulta "fallita" e GitHub ti manda un'email (vedi sotto come attivarla).
+name: controllo-dati
+
+on:
+  schedule:
+    - cron: '5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Controlla l'eta' dei dati
+        run: |
+          set -u
+          git init -q . && git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          # ramo | minuti massimi senza aggiornamenti | nome in italiano
+          ELENCO='dati-radar|120|Radar
+          dati-live|120|Stazioni live
+          dati-ilmeteo|120|ilmeteo.it
+          dati-riepilogo|120|Riepilogo (Lombardia, Nord, Italia)
+          dati-riepilogo-reg1|150|Riepilogo regioni (gruppo 1)
+          dati-riepilogo-reg2|150|Riepilogo regioni (gruppo 2)
+          dati-icond2|480|ICON-D2
+          dati-arome|720|AROME
+          dati-icch2|720|ICON-CH2
+          dati-gefs|720|GEFS
+          dati-gfs|720|GFS
+          dati-pioggia|720|Pioggia dei modelli
+          dati-polvere|1500|Polvere sahariana'
+          ADESSO=$(date +%s); MALE=0
+          {
+            echo '### Controllo dei dati'
+            echo
+            echo '| Dato | Ultimo aggiornamento | Esito |'
+            echo '|---|---|---|'
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "$ELENCO" | while IFS='|' read -r RAMO MAXM NOME; do
+            RAMO=$(echo "$RAMO" | tr -d ' '); [ -z "$RAMO" ] && continue
+            if git fetch -q --depth 1 origin "$RAMO" 2>/dev/null; then
+              T=$(git log -1 --format=%ct FETCH_HEAD); ETA=$(( (ADESSO - T) / 60 ))
+              if [ "$ETA" -gt "$MAXM" ]; then
+                echo "| $NOME | $ETA minuti fa | ❌ troppo vecchio (limite $MAXM) |" >> "$GITHUB_STEP_SUMMARY"
+                echo "::error::$NOME non si aggiorna da $ETA minuti (ramo $RAMO, limite $MAXM)"
+                echo "$RAMO" >> /tmp/male.txt
+              else
+                echo "| $NOME | $ETA minuti fa | ✅ |" >> "$GITHUB_STEP_SUMMARY"
+              fi
+            else
+              echo "| $NOME | ramo non trovato | ⚠️ |" >> "$GITHUB_STEP_SUMMARY"
+              echo "::warning::Il ramo $RAMO non esiste (ancora?)"
+            fi
+          done
+          if [ -s /tmp/male.txt ]; then
+            echo "Dati troppo vecchi: $(tr '\n' ' ' < /tmp/male.txt)"
+            exit 1
+          fi
+          echo "Tutti i dati sono aggiornati."
