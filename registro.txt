@@ -1,0 +1,33 @@
+run 20261219 12Z: parto
+  griglia DWD ICON-D2: 542040 punti totali, 131634 nella zona
+  scaricati 38 passi in 60 s (errori 0); continui fino a +37 h
+  scritti 15 riquadri, passi fino a +37 h
+  pubblicato su dati-icond2pt
+  scaricati 6 passi in 12 s (errori 0); continui fino a +43 h
+  scaricati 2 passi in 6 s (errori 0); continui fino a +45 h
+  scaricati 3 passi in 6 s (errori 0); continui fino a +48 h
+  scritti 15 riquadri, passi fino a +48 h
+  pubblicato su dati-icond2pt
+run 20261219 15Z: parto
+  scaricati 1 passi in 5 s (errori 0); continui fino a +0 h
+  scaricati 2 passi in 6 s (errori 0); continui fino a +2 h
+  scaricati 7 passi in 12 s (errori 0); continui fino a +9 h
+  scritti 15 riquadri, passi fino a +9 h
+  pubblicato su dati-icond2pt
+  scaricati 2 passi in 16 s (errori 0); continui fino a +11 h
+  scaricati 4 passi in 7 s (errori 0); continui fino a +15 h
+  scritti 15 riquadri, passi fino a +15 h
+  pubblicato su dati-icond2pt
+  scaricati 4 passi in 7 s (errori 0); continui fino a +19 h
+  scaricati 5 passi in 12 s (errori 0); continui fino a +24 h
+  scritti 15 riquadri, passi fino a +24 h
+  pubblicato su dati-icond2pt
+  scaricati 3 passi in 6 s (errori 0); continui fino a +27 h
+  scaricati 3 passi in 6 s (errori 0); continui fino a +30 h
+  scaricati 5 passi in 13 s (errori 0); continui fino a +35 h
+  scaricati 5 passi in 12 s (errori 0); continui fino a +40 h
+  scaricati 3 passi in 6 s (errori 0); continui fino a +43 h
+  scaricati 3 passi in 6 s (errori 0); continui fino a +46 h
+  scaricati 2 passi in 5 s (errori 0); continui fino a +48 h
+  scritti 15 riquadri, passi fino a +48 h
+  pubblicato su dati-icond2pt
