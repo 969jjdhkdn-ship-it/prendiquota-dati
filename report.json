@@ -1,0 +1,887 @@
+{
+ "passi": [
+  {
+   "url": "/api/datasets",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 31210
+  },
+  {
+   "url": "/api/datasets/ICON_2I_SURFACE_PRESSURE_LEVELS/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 5000
+  },
+  {
+   "url": "/api/datasets/ICON_2I_MODEL_LEVELS/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/ICON_2I_EPS/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/ICON_2I_RUC/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/ICON_2I_ASSIM_SURFACE_PRESSURE_LEVELS/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/ICON_2I_ASSIM_MODEL_LEVELS/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/MOLOCH_AIM/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/BOLAM/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3018
+  },
+  {
+   "url": "/api/datasets/MOLOCH/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 2641
+  },
+  {
+   "url": "/api/datasets/ICON_2I_ASSIM_all2km/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/ICON_2I_ASSIM_ita2km/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/ICON_2I_FCENS/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/ICON_2I_all2km/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/api/datasets/ICON_2I_ita2km/opendata",
+   "status": 200,
+   "tipo": "application/json",
+   "byte": 3
+  },
+  {
+   "url": "/app/license",
+   "status": 200,
+   "tipo": "text/html; charset=UTF-8",
+   "byte": 2336
+  },
+  {
+   "url": "/api/license",
+   "status": 404,
+   "tipo": "application/json",
+   "byte": 134
+  },
+  {
+   "url": "/api/licenses",
+   "status": 404,
+   "tipo": "application/json",
+   "byte": 134
+  }
+ ],
+ "elenco_da": "/api/datasets",
+ "dataset": [
+  {
+   "id": "ICON_2I_SURFACE_PRESSURE_LEVELS",
+   "name": "ICON-2I | surface and pressure levels",
+   "description": "ICON-2I surface and pressure levels: Deterministic run - surface and pressure levels, 2.2 km, forecast range +72h, run 00 and 12 UTC, domain: 49°N, 33°N, 3°E, 22°E",
+   "category": "FOR"
+  },
+  {
+   "id": "ICON_2I_MODEL_LEVELS",
+   "name": "ICON-2I | model levels",
+   "description": "ICON-2I model levels: Deterministic run - model levels, 2.2 km, forecast range +72h, run 00 and 12 UTC, domain: 49°N, 33°N, 3°E, 22°E",
+   "category": "FOR"
+  },
+  {
+   "id": "ICON_2I_EPS",
+   "name": "ICON-2I-EPS (ensemble)",
+   "description": "ICON_2I_EPS: 20 members ensemble, surface and pressure levels, 2.2 km, forecast range +51h, run 21 UTC, domain: 49°N, 33°N, 3°E, 22°E",
+   "category": "FOR"
+  },
+  {
+   "id": "ICON_2I_RUC",
+   "name": "ICON-2I-RUC (Rapid Update Cycle)",
+   "description": "ICON_2I_RUC: Deterministic run updated every 3 hours- surface and pressure levels, 2.2 km, forecast range +24h, run 00, 03, 06, 09, 12, 15, 18 and 21 UTC, domain: 49°N, 33°N, 3° E, 22°E",
+   "category": "FOR"
+  },
+  {
+   "id": "ICON_2I_ASSIM_SURFACE_PRESSURE_LEVELS",
+   "name": "ICON-2I-ASSIM (analysis) | surface and pressure levels",
+   "description": "ICON-2I-ASSIM surface and pressure levels: Assimilation background - surface and pressure levels, 2.2 km, hourly runs, domain: 49°N, 33°N, 3°E, 22°E",
+   "category": "FOR"
+  },
+  {
+   "id": "ICON_2I_ASSIM_MODEL_LEVELS",
+   "name": "ICON-2I-ASSIM (analysis) | model levels",
+   "description": "ICON-2I-ASSIM model levels: Assimilation background - model levels, 2.2 km, hourly runs, domain: 49°N, 33°N, 3°E, 22°E",
+   "category": "FOR"
+  },
+  {
+   "id": "WRF",
+   "name": "WRF",
+   "description": "WRF operational chain run by ItaliaMeteo, CIMA and LaMMA: Deterministic run - surface and pressure levels, 1.5 km, forecast range +72h, run 00 and 12 UTC",
+   "category": "FOR"
+  },
+  {
+   "id": "MOLOCH_AIM",
+   "name": "MOLOCH-AIM",
+   "description": "MOLOCH operational chain run by ItaliaMeteo, CNR-ISAC and Moloch Consortium: Deterministic run - surface and pressure levels, 1.5 km, forecast range +72h, run 00 UTC",
+   "category": "FOR"
+  },
+  {
+   "id": "SEASONAL",
+   "name": "Seasonal Forecast | 0.1° downscaling",
+   "description": "Seasonal Forecast: Downscaled ECMWF SEAS5 daily maximum and minimum temperature and total precipitation with ensemble members. Domain: 48°N, 35°N, 6°E, 19°E.",
+   "category": "FOR"
+  },
+  {
+   "id": "SUBSEASONAL",
+   "name": "Sub-Seasonal Forecast | 0.4° weekly probabilities",
+   "description": "ECMWF extended-range weekly probabilities for 2-metre temperature and total precipitation, summarized into dominant below/near/above-normal scenarios with extreme-quintile highlighting. Four weekly periods on a 0.4° grid. Domain: 29.0°–52.2°N, 12.2°W–42.2°E.",
+   "category": "FOR"
+  },
+  {
+   "id": "BOLAM",
+   "name": "BOLAM-ISAC",
+   "description": "Bolam ISAC-CNR model, 8km",
+   "category": "FOR"
+  },
+  {
+   "id": "MOLOCH",
+   "name": "MOLOCH-ISAC",
+   "description": "Moloch ISAC-CNR model, 1.2km",
+   "category": "FOR"
+  },
+  {
+   "id": "WRF_DA_ITA",
+   "name": "WRF_DA_ITA",
+   "description": "WRF at 2.5 km, run by CIMA Foundation, including assimilation of RADAR CAPPI data - Italy area",
+   "category": "FOR"
+  },
+  {
+   "id": "WRF_OL",
+   "name": "WRF_OL",
+   "description": "WRF at 1.5 km, run by CIMA Foundation - Italy area",
+   "category": "FOR"
+  },
+  {
+   "id": "dpcn-basilicata",
+   "name": "dpcn-basilicata",
+   "description": "DPCN-BASILICATA - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Basilicata Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-bolzanoboze",
+   "name": "dpcn-bolzanoboze",
+   "description": "DPCN-BOLZANOBOZE - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Autonomous Province of Bolzano - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-calabria",
+   "name": "dpcn-calabria",
+   "description": "DPCN-CALABRIA - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Calabria Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-campania",
+   "name": "dpcn-campania",
+   "description": "DPCN-CAMPANIA - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Campania Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-lazio",
+   "name": "dpcn-lazio",
+   "description": "DPCN-LAZIO - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Lazio Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-liguria",
+   "name": "dpcn-liguria",
+   "description": "DPCN-LIGURIA - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Liguria Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-lombardia",
+   "name": "dpcn-lombardia",
+   "description": "DPCN-LOMBARDIA - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Lombardia Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-marche",
+   "name": "dpcn-marche",
+   "description": "DPCN-MARCHE - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Marche Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-molise",
+   "name": "dpcn-molise",
+   "description": "DPCN-MOLISE - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Molise Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-piemonte",
+   "name": "dpcn-piemonte",
+   "description": "DPCN-PIEMONTE - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Piemonte Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-puglia",
+   "name": "dpcn-puglia",
+   "description": "DPCN-PUGLIA - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Puglia Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-sardegna",
+   "name": "dpcn-sardegna",
+   "description": "DPCN-SARDEGNA - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Sardegna Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-sicilia",
+   "name": "dpcn-sicilia",
+   "description": "DPCN-SICILIA - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Sicilia Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-umbria",
+   "name": "dpcn-umbria",
+   "description": "DPCN-UMBRIA - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Umbria Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "dpcn-veneto",
+   "name": "dpcn-veneto",
+   "description": "DPCN-VENETO - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Veneto Region - DPCN Network",
+   "category": "OBS"
+  },
+  {
+   "id": "agrmet",
+   "name": "agrmet-emiliaromagna",
+   "description": "ER - AGRMET - Agrometeorological stations of Emilia Romagna",
+   "category": "OBS"
+  },
+  {
+   "id": "boa",
+   "name": "boa-emiliaromagna",
+   "description": "ER - BOA - Meteorological and oceanographic data from stations of Northern Adriatic",
+   "category": "OBS"
+  },
+  {
+   "id": "claster",
+   "name": "claster-emiliaromagna",
+   "description": "ER - CLASTER - Meteorological data from STIMA stations",
+   "category": "OBS"
+  },
+  {
+   "id": "locali",
+   "name": "locali-emiliaromagna",
+   "description": "ER - LOCALI - Meteorological stations of Emilia Romagna",
+   "category": "OBS"
+  },
+  {
+   "id": "marefe",
+   "name": "marefe-emiliaromagna",
+   "description": "ER - MAREFE - Meteorological and oceanographic data from stations of Northern Adriatic - Catalogue integration carried out within the framework of the AdriaClimPlus project",
+   "category": "OBS"
+  },
+  {
+   "id": "simnbo",
+   "name": "simnbo-emiliaromagna",
+   "description": "ER - SIMNBO - Hydrometeorological network of the central-eastern Emilia Romagna",
+   "category": "OBS"
+  },
+  {
+   "id": "simnpr",
+   "name": "simnpr-emiliaromagna",
+   "description": "ER - SIMNPR - Hydrometeorological network of the central-western Emilia Romagna",
+   "category": "OBS"
+  },
+  {
+   "id": "spdsra",
+   "name": "spdsra-emiliaromagna",
+   "description": "ER - SPDSRA - Network of Soil Conservation Provincial Service of Ravenna",
+   "category": "OBS"
+  },
+  {
+   "id": "urbane",
+   "name": "urbane-emiliaromagna",
+   "description": "ER - URBANE - Urban meteorological stations of Emilia Romagna, typically placed on top of buildings",
+   "category": "OBS"
+  },
+  {
+   "id": "open-trentino",
+   "name": "open-trentino",
+   "description": "OPEN-TRENTINO - Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Autonomous Province of Trento",
+   "category": "OBS"
+  },
+  {
+   "id": "mnw",
+   "name": "meteonetwork",
+   "description": "MNW - Data from the amateur weather stations of the MeteoNetwork network",
+   "category": "OBS"
+  },
+  {
+   "id": "arpafvg",
+   "name": "ARPAFVG-Friuli Venezia Giulia",
+   "description": "ARPAFVG-FRIULI-VENEZIA-GIULIA | Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network",
+   "category": "OBS"
+  },
+  {
+   "id": "sir-toscana",
+   "name": "SIR-toscana",
+   "description": "SIR-TOSCANA | Sensor data collected by ground stations of the meteo hydro pluviometric monitoring network - Toscana Region, Regional Hydrological Service",
+   "category": "OBS"
+  },
+  {
+   "id": "ww3",
+   "name": "WW3 MEDITA",
+   "description": "WW3 sea wave model, forecast range +72h, run 00 UTC, Mediterranean domain: 46°N, 30°N, 7°W, 36°E",
+   "category": "SEA"
+  },
+  {
+   "id": "shyfem",
+   "name": "SHYFEM",
+   "description": "SHYFEM 2D model for circulation and water levels, Mediterranean area",
+   "category": "SEA"
+  },
+  {
+   "id": "radar_sri_dpc",
+   "name": "radar sri dpc",
+   "description": "Surface Rainfall Intensity from the national radar composite of Civil Protection Department",
+   "category": "RAD"
+  },
+  {
+   "id": "ICON_2I_ASSIM_all2km",
+   "name": "ICON-2I_ASSIM_all2km [NOT OPERATIONAL]",
+   "description": "ICON_2I_ASSIM_all2km [ARCHIVE FROM 4th February 2025 TO 26th May 2025 run 00] : ICON at 2.2km assimilation background - full domain (49°N, 33°N, 3° E, 22°E) - surface and pressure levels",
+   "category": "FOR"
+  },
+  {
+   "id": "ICON_2I_ASSIM_ita2km",
+   "name": "ICON-2I_ASSIM_ita2km [NOT OPERATIONAL]",
+   "description": "ICON_2I_ASSIM_ita2km [ARCHIVE FROM 4th February 2025 TO 26th May 2025 run 00] : ICON at 2.2km assimilation background - Italy area (47°N, 35°N, 6°E, 18°E) - surface and model levels",
+   "category": "FOR"
+  },
+  {
+   "id": "ICON_2I_FCENS",
+   "name": "ICON-2I_FCENS [NOT OPERATIONAL]",
+   "description": "ICON_2I_FCENS [ARCHIVE FROM 18th June 2024 TO 26th May 2025 run 00] : ICON at 2.2km ensemble forecast - full domain - surface and pressure levels",
+   "category": "FOR"
+  },
+  {
+   "id": "ICON_2I_all2km",
+   "name": "ICON-2I_all2km [NOT OPERATIONAL]",
+   "description": "ICON_2I_all2km [ ARCHIVE FROM 29th September 2024 TO 26th May 2025 run 00] : ICON at 2.2km - full domain (49°N, 33°N, 3° E, 22°E) - surface and pressure levels",
+   "category": "FOR"
+  },
+  {
+   "id": "ICON_2I_ita2km",
+   "name": "ICON-2I_ita2km [NOT OPERATIONAL]",
+   "description": "ICON_2I_ita2km [ARCHIVE FROM 29th September 2024 TO 26th May 2025 run 00]  : ICON at 2.2km - Italy area (47°N, 35°N, 6°E, 18°E) - surface and model levels",
+   "category": "FOR"
+  },
+  {
+   "id": "swan-ita",
+   "name": "SWAN-ITA [NOT OPERATIONAL]",
+   "description": "SWAN sea wave model, Italian area, (archive from 16th January 2025 to 30th September 2025 run 00)",
+   "category": "SEA"
+  },
+  {
+   "id": "swan-med",
+   "name": "SWAN-MED [NOT OPERATIONAL]",
+   "description": "SWAN sea wave model, Mediterranean area, (archive  from 16th January 2025 to 30th September 2025 run 00)",
+   "category": "SEA"
+  },
+  {
+   "id": "radar_dpc",
+   "name": "radar_dpc [NOT OPERATIONAL]",
+   "description": "Surface Rainfall Intensity from Radar-DPC  [ ARCHIVE FROM 19th October 2020 TO 2nd February 2026]",
+   "category": "RAD"
+  }
+ ],
+ "pacchetti": {
+  "ICON_2I_SURFACE_PRESSURE_LEVELS": [
+   {
+    "date": "2026-12-19",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261219T015728Z-6032141e-6f59-483b-a9c0-f9baf85d51f1.grib"
+   },
+   {
+    "date": "2026-12-18",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261218T015736Z-fdf82a4d-20d9-415f-a94d-ee6f34fbf9e2.grib"
+   },
+   {
+    "date": "2026-12-18",
+    "run": "12:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261218T134828Z-f8621b5c-bd3e-44f0-ab21-7d4a11bf8e8a.grib"
+   },
+   {
+    "date": "2026-12-17",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261217T015316Z-9065e234-079f-4fcc-aae6-1298ddc73f1d.grib"
+   },
+   {
+    "date": "2026-12-17",
+    "run": "12:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261217T134721Z-35ce8809-dff6-454f-ad93-d8362faddccf.grib"
+   },
+   {
+    "date": "2026-12-16",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261216T013743Z-7cc41d58-0347-497e-a862-9fc3528a8c23.grib"
+   },
+   {
+    "date": "2026-12-16",
+    "run": "12:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261216T143841Z-27256073-9019-4d3c-a6e7-20bf9cae474d.grib"
+   },
+   {
+    "date": "2026-12-15",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261215T014813Z-e4b2a13d-1d71-4d7d-a6de-bc86794f5ad4.grib"
+   },
+   {
+    "date": "2026-12-15",
+    "run": "12:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261215T133746Z-75601797-1443-4b41-80a9-98a3b2ffe91a.grib"
+   },
+   {
+    "date": "2026-12-14",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261214T013854Z-4ed6b81d-52f0-40ba-986b-49aaf7aa1df2.grib"
+   },
+   {
+    "date": "2026-12-14",
+    "run": "12:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261214T134718Z-b91c5401-3db4-4c8f-aa7a-5477c7d08778.grib"
+   },
+   {
+    "date": "2026-12-13",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261213T101849Z-d13d45d1-09a9-47ea-b09c-218563089d4e.grib"
+   },
+   {
+    "date": "2026-12-13",
+    "run": "12:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261213T133953Z-d9793d25-bedd-4166-a810-32fb720199ce.grib"
+   },
+   {
+    "date": "2026-12-12",
+    "run": "12:00",
+    "vars": [
+     "Temperature (K)",
+     "Dewpoint temperature (K)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "Snow depth water equivalent (kg m-2)",
+     "u-component of wind (m/s)",
+     "v-component of wind (m/s)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261212T134421Z-504c36fe-dafb-4efb-93b0-bb00c934aeb7.grib"
+   }
+  ],
+  "ICON_2I_MODEL_LEVELS": [],
+  "ICON_2I_EPS": [],
+  "ICON_2I_RUC": [],
+  "ICON_2I_ASSIM_SURFACE_PRESSURE_LEVELS": [],
+  "ICON_2I_ASSIM_MODEL_LEVELS": [],
+  "MOLOCH_AIM": [],
+  "BOLAM": [
+   {
+    "date": "2026-12-19",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261219T050905Z-d064b5ac-84e4-40fc-a2da-d69eb5682fe6.grib"
+   },
+   {
+    "date": "2026-12-18",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261218T050819Z-18a27caa-8c36-45aa-a85d-6f8c9cb90c76.grib"
+   },
+   {
+    "date": "2026-12-17",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261217T050819Z-db5be34a-3dd7-41e0-9fdb-90afa9ed7d98.grib"
+   },
+   {
+    "date": "2026-12-16",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261216T050829Z-7dc81925-f688-475a-8d42-67cd96673196.grib"
+   },
+   {
+    "date": "2026-12-15",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261215T050831Z-cc0ac0f1-312e-4674-8c0c-06d41f747203.grib"
+   },
+   {
+    "date": "2026-12-14",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261214T050636Z-39c1a2be-45df-42db-bdd9-7ee07a06510e.grib"
+   },
+   {
+    "date": "2026-12-13",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261213T050822Z-bbbf9e77-e93b-463a-9a8d-2979c5814817.grib"
+   },
+   {
+    "date": "2026-12-12",
+    "run": "00:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261212T050814Z-a512daae-462a-46d3-9137-d126773fcc46.grib"
+   }
+  ],
+  "MOLOCH": [
+   {
+    "date": "2026-12-18",
+    "run": "03:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261218T080052Z-eee7e242-7fbc-4160-8d4c-96c9b1887480.grib"
+   },
+   {
+    "date": "2026-12-17",
+    "run": "03:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261217T080007Z-24152d02-1178-48a4-b0a3-fd9a30969c3a.grib"
+   },
+   {
+    "date": "2026-12-16",
+    "run": "03:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261216T080509Z-cd3ecdd4-cc09-40d3-b4ee-3ef09c27732f.grib"
+   },
+   {
+    "date": "2026-12-15",
+    "run": "03:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261215T075513Z-4647684d-982e-4614-a6a5-27c59b9bded2.grib"
+   },
+   {
+    "date": "2026-12-14",
+    "run": "03:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261214T075943Z-0d51d95e-0bf6-4a6e-bb1f-3fd43072e754.grib"
+   },
+   {
+    "date": "2026-12-13",
+    "run": "03:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261213T080548Z-e92d90d5-659b-4eb0-b00e-fb5e1f16a26c.grib"
+   },
+   {
+    "date": "2026-12-12",
+    "run": "03:00",
+    "vars": [
+     "Temperature (K)",
+     "Dew point temperature (K)",
+     "Water equivalent of accumulated snow depth (kg m-2)",
+     "Total precipitation rate (kg m-2 s-1)",
+     "u-component of wind (m s-1)",
+     "v-component of wind (m s-1)",
+     "Pressure reduced to MSL (Pa)",
+     "Total cloud cover (%)"
+    ],
+    "filename": "data-20261212T080141Z-22cb74fc-484a-429a-8fdc-109a7ad66554.grib"
+   }
+  ],
+  "ICON_2I_ASSIM_all2km": [],
+  "ICON_2I_ASSIM_ita2km": [],
+  "ICON_2I_FCENS": [],
+  "ICON_2I_all2km": [],
+  "ICON_2I_ita2km": []
+ }
+}
