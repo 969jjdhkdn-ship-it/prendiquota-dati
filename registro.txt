@@ -1,0 +1,17 @@
+run 2026121915 passi [3, 6, 9, 12, 15, 18, 21, 24, 27]
+  griglia ICON-D2: 542040 punti totali, 82487 nella zona
+{
+ "emesso": "2026-12-19T16:03Z",
+ "run": "2026121915",
+ "da": "2026-12-19T19:00",
+ "a": "2026-12-20T19:00",
+ "da_txt": "sabato 19 19:00",
+ "a_txt": "domenica 20 19:00",
+ "righe": [
+  "Tempo instabile su gran parte del Nord Italia, con precipitazioni molto abbondanti diffuse, in particolare su Friuli Venezia Giulia, Trentino-Alto Adige, Veneto e Lombardia.",
+  "La situazione resta mediamente invariata nel corso delle 24 ore (momento più instabile: nella notte). Le punte più alte arrivano a circa 131 mm in 24 ore.",
+  "Zero termico attorno a 2100 m.",
+  "Da segnalare: vento forte, con raffiche fino a 55 km/h (Trieste)."
+ ],
+ "fonte": "DWD ICON-D2"
+}
