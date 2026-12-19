@@ -1,0 +1,6 @@
+  run temperatura: ['2026121900', '2026121903', '2026121906', '2026121909', '2026121912', '2026121915']
+  run 2026-12-19T15:00:00Z: T_2M continuo fino a +33 ore (34 file)
+  ICON-CH1 run delle 03Z: arriva a +45 ore
+modelli con un run utilizzabile: {'icond2': ('2026-12-19 15Z', 48), 'icch1': ('2026-12-19 15Z', 33), 'icch1b': ('2026-12-19 03Z', 45), 'icon2i': ('2026-12-19 12Z', 72)}
+T0 = 2026-12-19 18Z · chiave: 2026121918|icch1:2026121915,icch1b:2026121903,icon2i:2026121912,icond2:2026121915
+gia' pubblicato: non faccio niente
