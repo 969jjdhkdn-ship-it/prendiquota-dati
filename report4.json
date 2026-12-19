@@ -1,0 +1,258 @@
+{
+ "passi": [
+  {
+   "key": true,
+   "secret": true,
+   "passo": "chiavi presenti"
+  },
+  {
+   "scade": "2026-12-19 09:54:50.308508+00:00",
+   "passo": "token ottenuto"
+  },
+  {
+   "n": 6,
+   "elenco": [
+    [
+     "EO:EUM:DAT:0782",
+     "LI Lightning Groups - MTG - 0 degree"
+    ],
+    [
+     "EO:EUM:DAT:0687",
+     "LI Accumulated Flash Area - MTG - 0 degree"
+    ],
+    [
+     "EO:EUM:DAT:0686",
+     "LI Accumulated Flashes - MTG - 0 degree"
+    ],
+    [
+     "EO:EUM:DAT:0688",
+     "LI Accumulated Flash Radiance - MTG - 0 degree"
+    ],
+    [
+     "EO:EUM:DAT:0690",
+     "LI Lightning Events Filtered - MTG - 0 degree"
+    ],
+    [
+     "EO:EUM:DAT:0691",
+     "LI Lightning Flashes - MTG - 0 degree"
+    ]
+   ],
+   "passo": "collezioni lightning"
+  },
+  {
+   "titolo": "LI Lightning Flashes - MTG - 0 degree",
+   "trovati": 4,
+   "primi": [
+    "W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--x-x--ARC-x_C_EUMT_20261219092023_L2PF_OPE_20261219091003_20261219092003_N__O_0056_0000",
+    "W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--x-x--ARC-x_C_EUMT_20261219091023_L2PF_OPE_20261219090003_20261219091003_N__O_0055_0000",
+    "W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--x-x--ARC-x_C_EUMT_20261219090021_L2PF_OPE_20261219085003_20261219090003_N__O_0054_0000"
+   ],
+   "tempi": [
+    "2026-12-19 09:10:03",
+    "2026-12-19 09:00:03",
+    "2026-12-19 08:50:03"
+   ],
+   "dimensioni": [
+    86,
+    90,
+    82
+   ],
+   "passo": "prodotti EO:EUM:DAT:0691"
+  },
+  {
+   "lista": [
+    "W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--CHK-BODY--ARC-NC4E_C_EUMT_20261219092020_L2PF_OPE_20261219091003_20261219092003_N__O_0056_0001.nc",
+    "W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--CHK-TRAIL--ARC-NC4E_C_EUMT_20261219092023_L2PF_OPE_20261219091003_20261219092003_N__O_0056_0002.nc",
+    "manifest.xml",
+    "quicklooks/W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--QCK-IMAGE--ARC-PNG_C_EUMT_20261219092020_L2PF_OPE_20261219091003_20261219092003_N__O_0056_0001.png",
+    "W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--QCK-IMAGE--ARC-PNG_C_EUMT_20261219092020_L2PF_OPE_20261219091003_20261219092003_N__O_0056_0001.jpg",
+    "EOPMetadata.xml"
+   ],
+   "passo": "entries"
+  },
+  {
+   "byte": 67152,
+   "variabili": {
+    "auxiliary_dataset_identifier": "<class 'str'> [2] None Auxiliary dataset identifier",
+    "auxiliary_dataset_status": "int8 [2] None Status of auxiliary dataset",
+    "l1b_missing_warning": "int8 [] None Expected L1b inputs missing",
+    "l1b_geolocation_warning": "int8 [] None L1b geolocation warning",
+    "l1b_radiometric_warning": "int8 [] None L1b radiometric warning",
+    "flash_time": "float64 [1600] seconds since 2000-01-01 00:00:00.0 Nominal flash time",
+    "latitude": "int16 [1600] degrees_north Latitude of flash",
+    "longitude": "int16 [1600] degrees_east Longitude of flash",
+    "radiance": "uint16 [1600] mW.m-2.sr-1 Radiance of flash",
+    "flash_id": "uint32 [1600] None LI L2 Flash IDs",
+    "number_of_groups": "uint16 [1600] None Number of groups in each flash",
+    "number_of_events": "uint16 [1600] None Number of events in each flash",
+    "flash_duration": "uint16 [1600] ms Flash duration",
+    "flash_footprint": "uint16 [1600] None Flash footprint size",
+    "truncated_flashes": "uint16 [0] None Truncated flash indices",
+    "flash_filter_confidence": "uint8 [1600] None L2 filtered flash confidence"
+   },
+   "attributi": {
+    "title": "",
+    "summary": "",
+    "keywords": "",
+    "keywords_vocabulary": "",
+    "subtype": "",
+    "component1": "",
+    "component2": "",
+    "component3": "",
+    "algorithm_version": "",
+    "format_version": "",
+    "special_compression": "",
+    "subsetting": "",
+    "runtime_data": "",
+    "parent_data": "",
+    "group_tag": "",
+    "subsettable_groups": "",
+    "subsettable_groups_present": "",
+    "mtg_name": "",
+    "alternative_name": "",
+    "purpose": "",
+    "id": "",
+    "naming_authority": "EUMETSAT",
+    "cdm_datatype": "",
+    "geospatial_lat_min": "-82.0",
+    "geospatial_lat_max": "82.0"
+   },
+   "passo": "contenuto W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--CHK-BODY--ARC-NC4E_C_EUMT_2026121909202"
+  },
+  {
+   "valori": {
+    "flash_time": [
+     "850986602.7143",
+     "850987202.0146",
+     1600
+    ],
+    "latitude": [
+     "-42.938103",
+     "49.177803",
+     1600
+    ],
+    "longitude": [
+     "-80.2656",
+     "35.0325",
+     1600
+    ],
+    "radiance": [
+     "2.0",
+     "36703.0",
+     1600
+    ],
+    "number_of_groups": [
+     "1",
+     "269",
+     1600
+    ],
+    "number_of_events": [
+     "1",
+     "2908",
+     1600
+    ]
+   },
+   "passo": "esempio valori"
+  },
+  {
+   "byte": 42692,
+   "variabili": {
+    "l2_flashes_per_second": "uint16 [12] None Number of flashes per second",
+    "l2_groups_per_second": "uint16 [12] None Number of groups per second",
+    "l2_events_per_second": "uint16 [12] None Number of events per second",
+    "l2_single_group_flash_per_second": "uint16 [12] None Number of single group flashes per secon",
+    "l2_fragmented_flash_per_second": "uint16 [12] None Number of flashes with fragmented footpr",
+    "l2_small_flash_per_second": "uint16 [12] None Number of flashes with small footprint p",
+    "filter_rejection_rates": "float32 [17] None Rejection rates for each L2 filter",
+    "group_rejection_rate": "float32 [] None Overall group rejection rate",
+    "flash_rejection_rate": "float32 [] None Overall flash rejection rate",
+    "average_group_size": "float32 [] None Average number of events per group",
+    "average_bkg_gradient_groups": "float32 [] None Average background gradient in group",
+    "average_bkg_gradient_flashes": "float32 [] None Average background gradient in flashes",
+    "event_energy_ranges": "float32 [16] mW.m-2.sr-1 Event Energy bin boundaries",
+    "event_energy_histogram": "int32 [16] None Frequency of Events Energy per histogram",
+    "event_bkg_radiance_ranges": "float32 [10] W.m-2.sr-1.μm-1 Event background radiance histogram bin ",
+    "event_bkg_radiance_histogram": "int32 [10] None Frequency of event background radiances ",
+    "group_total_energy_ranges": "float32 [16] mW.m-2.sr-1 Group total energy histogram bin boundar",
+    "group_total_energy_histogram": "int32 [16] None Frequency of Group total energy per hist",
+    "group_area_ranges": "float32 [15] km^2 Group Area histogram bin boundaries",
+    "group_area_histogram": "int32 [15] None Frequency of Group Area per histogram bi",
+    "flash_total_energy_ranges": "float32 [16] mW.m-2.sr-1 Flash Total Energy histogram bin boundar",
+    "flash_total_energy_histogram": "int32 [16] None Frequency of Flash Total Energy per hist",
+    "flash_area_ranges": "float32 [11] km^2 Flash Area histogram bin boundaries",
+    "flash_area_histogram": "int32 [11] None Frequency of Flash Area per histogram bi",
+    "flash_duration_ranges": "float32 [15] s Flash Duration histogram bin boundaries",
+    "flash_duration_histogram": "int32 [15] None Frequency of Flash Duration per histogra",
+    "groups_per_flash_ranges": "uint16 [10] None Groups per Flash histogram bin boundarie",
+    "groups_per_flash_histogram": "int32 [10] None Frequency of Groups per Flash per histog",
+    "events_per_flash_ranges": "uint16 [10] None Events per Flash histogram bin boundarie",
+    "events_per_flash_histogram": "int32 [10] None Frequency of Events per Flash per histog",
+    "events_per_group_ranges": "uint16 [10] None Events per Group histogram bin boundarie",
+    "events_per_group_histogram": "int32 [10] None Frequency of Events per Group per histog",
+    "group_sobel_ranges": "float32 [12] None Group Sobel histogram bin boundaries",
+    "group_sobel_histogram": "int32 [12] None Frequency of Group Sobel per histogram b",
+    "flash_sobel_ranges": "float32 [12] None Flash Sobel histogram bin boundaries",
+    "flash_sobel_histogram": "int32 [12] None Frequency of Flash Sobel per histogram b",
+    "available_body_chunks": "<class 'str'> [1] None Names of body chunk files produced for t"
+   },
+   "attributi": {
+    "title": "",
+    "summary": "",
+    "keywords": "",
+    "keywords_vocabulary": "",
+    "subtype": "",
+    "component1": "",
+    "component2": "",
+    "component3": "",
+    "algorithm_version": "",
+    "format_version": "",
+    "special_compression": "",
+    "subsetting": "",
+    "runtime_data": "",
+    "parent_data": "",
+    "group_tag": "",
+    "subsettable_groups": "",
+    "subsettable_groups_present": "",
+    "mtg_name": "",
+    "alternative_name": "",
+    "purpose": "",
+    "id": "",
+    "naming_authority": "EUMETSAT",
+    "cdm_datatype": "",
+    "geospatial_lat_min": "-82.0",
+    "geospatial_lat_max": "82.0"
+   },
+   "passo": "contenuto W_XX-EUMETSAT-Darmstadt,IMG+SAT,MTI1+LI-2-LFL--FD--CHK-TRAIL--ARC-NC4E_C_EUMT_202612190920"
+  },
+  {
+   "valori": {},
+   "passo": "esempio valori"
+  }
+ ],
+ "collezioni": [
+  [
+   "EO:EUM:DAT:0782",
+   "LI Lightning Groups - MTG - 0 degree"
+  ],
+  [
+   "EO:EUM:DAT:0687",
+   "LI Accumulated Flash Area - MTG - 0 degree"
+  ],
+  [
+   "EO:EUM:DAT:0686",
+   "LI Accumulated Flashes - MTG - 0 degree"
+  ],
+  [
+   "EO:EUM:DAT:0688",
+   "LI Accumulated Flash Radiance - MTG - 0 degree"
+  ],
+  [
+   "EO:EUM:DAT:0690",
+   "LI Lightning Events Filtered - MTG - 0 degree"
+  ],
+  [
+   "EO:EUM:DAT:0691",
+   "LI Lightning Flashes - MTG - 0 degree"
+  ]
+ ]
+}
