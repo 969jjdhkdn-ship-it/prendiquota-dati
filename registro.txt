@@ -1,0 +1,19 @@
+  run 2026-12-19T03:00:00Z: T_2M continuo fino a +45 ore (46 file)
+run scelto: 2026-12-19T03:00:00Z · ore disponibili: 45
+  messaggi delle costanti: [('unknown', -1.0, 50.0), ('ci', 0.0, 1.0), ('cl', 0.0, 1.0), ('lsm', 0.0, 1.0), ('h', -14.646, 4439.979), ('lai', 0.0, 5.0), ('unknown', 0.0, 1.5), ('unknown', 0.0, 0.0), ('recbfas', 0.0, 557.141), ('veg', 0.0, 85.232), ('unknown', 1.0, 9.0), ('sdor', 0.0, 991.125), ('isor', 0.0, 1.0), ('anor', -1.571, 1.571), ('slor', 0.0, 5.583), ('tlon', -0.817, 17.711), ('tlat', 42.028, 50.501)]
+  lat prima della conversione: 42.0279..50.5006, lon -0.8171..17.7107
+  lat 42.028..50.501, lon -0.817..17.711
+  griglia ICON-CH1: 1147980 punti totali, 422125 nella zona
+  T_2M: 46 file
+  U_10M: 46 file
+  V_10M: 46 file
+  VMAX_10M: 46 file
+  HZEROCL: 46 file
+  SNOWLMT: 46 file
+  TOT_PREC: 46 file
+file da leggere: 127
+letti in 178 s, errori: 0
+livelli di pressione: 16 ore da calcolare (file T, P, U, V a tutti i livelli)
+  Stati: 190 linee, laghi: 6
+cartine da disegnare: 819
+fatto: 819 immagini in 827 s
