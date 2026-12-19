@@ -1,0 +1,43 @@
+name: Bollettini
+# Trascina un file di bollettino (qualsiasi nome, per esempio "previsione (3).json") nella cartella bollettini/.
+# Il workflow prende quello piu' recente, controlla che sia valido e lo copia in previsione.json, che e' il file letto dal sito.
+# I file restano nella cartella bollettini/: e' l'archivio.
+on:
+  push:
+    branches: [main]
+    paths: ['bollettini/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scegli il bollettino piu' recente e pubblicalo
+        run: |
+          python3 - <<'PY'
+          import glob, json, shutil, sys
+          scelto = None
+          for f in sorted(glob.glob('bollettini/*.json')):
+              try:
+                  d = json.load(open(f, encoding='utf-8'))
+                  assert d.get('righe') and d.get('emesso') and d.get('titolo')
+              except Exception as e:
+                  print('saltato (non valido):', f, e); continue
+              if scelto is None or d['emesso'] > scelto[0]:
+                  scelto = (d['emesso'], f)
+          if not scelto:
+              print('nessun bollettino valido: previsione.json non cambia'); sys.exit(1)
+          shutil.copyfile(scelto[1], 'previsione.json')
+          print('pubblicato:', scelto[1], scelto[0])
+          PY
+      - name: Salva nel repository
+        run: |
+          git config user.name "bollettini"
+          git config user.email "actions@users.noreply.github.com"
+          git add previsione.json
+          git diff --cached --quiet && echo "previsione.json gia' aggiornato" || (git commit -m "Pubblica bollettino" && git push)
