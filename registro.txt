@@ -1,0 +1,54 @@
+run scelto: 2026121912
+  73 messaggi nel file
+  livello None: ore lette: 73
+  T_2M: 73 ore in 15 s
+  73 messaggi nel file
+  livello None: ore lette: 73
+  U_10M: 73 ore in 25 s
+  73 messaggi nel file
+  livello None: ore lette: 73
+  V_10M: 73 ore in 38 s
+  73 messaggi nel file
+  nota (livello None): date dei messaggi non utilizzabili, uso l'ordine
+  livello None: ore lette: 21
+  TOT_PREC: 21 ore in 45 s
+variabili opzionali trovate: ['HZEROCL', 'SNOWLMT', 'SNOW_CON', 'SNOW_GSP', 'VMAX_10M']
+  73 messaggi nel file
+  livello None: ore lette: 21
+  HZEROCL letta in 58 s
+  73 messaggi nel file
+  livello None: ore lette: 21
+  SNOWLMT letta in 65 s
+  73 messaggi nel file
+  nota (livello None): date dei messaggi non utilizzabili, uso l'ordine
+  livello None: ore lette: 21
+  VMAX_10M letta in 71 s
+  73 messaggi nel file
+  nota (livello None): date dei messaggi non utilizzabili, uso l'ordine
+  livello None: ore lette: 21
+  SNOW_GSP letta in 78 s
+  73 messaggi nel file
+  nota (livello None): date dei messaggi non utilizzabili, uso l'ordine
+  livello None: ore lette: 21
+  SNOW_CON letta in 85 s
+  73 messaggi nel file
+  livello None: ore lette: 21
+  T a 850 hPa letta in 92 s
+  73 messaggi nel file
+  livello None: ore lette: 21
+  T a 925 hPa letta in 99 s
+  73 messaggi nel file
+  livello None: ore lette: 21
+  U a 850 hPa letta in 106 s
+  73 messaggi nel file
+  livello None: ore lette: 21
+  U a 925 hPa letta in 113 s
+  73 messaggi nel file
+  livello None: ore lette: 21
+  V a 850 hPa letta in 120 s
+  73 messaggi nel file
+  livello None: ore lette: 21
+  V a 925 hPa letta in 127 s
+  Stati: 190 linee, laghi: 6
+cartine da disegnare: 1057
+fatto: 1057 immagini in 527 s
