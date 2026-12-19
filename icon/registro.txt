@@ -1,0 +1,3 @@
+18:25:45 run 20261219 12Z: parto
+18:25:49   griglia DWD ICON globale: 2949120 punti totali, 11988 nella zona
+18:28:10   scaricati 113 passi in 139 s (errori 0); continui fino a +180 h
