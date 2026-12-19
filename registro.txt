@@ -1,0 +1,34 @@
+run 20261219 06Z: parto
+  griglia DWD ICON globale: 2949120 punti totali, 11988 nella zona
+  scaricati 93 passi in 176 s (errori 0); continui fino a +120 h
+  scritti 49 riquadri, passi fino a +120 h
+  pubblicato su dati-icon
+run 20261219 12Z: parto
+  scaricati 1 passi in 6 s (errori 0); continui fino a +0 h
+  scaricati 4 passi in 8 s (errori 0); continui fino a +4 h
+  scaricati 12 passi in 22 s (errori 0); continui fino a +16 h
+  scaricati 4 passi in 33 s (errori 0); continui fino a +20 h
+  scaricati 8 passi in 16 s (errori 0); continui fino a +28 h
+  scritti 49 riquadri, passi fino a +28 h
+  pubblicato su dati-icon
+  scaricati 8 passi in 15 s (errori 0); continui fino a +36 h
+  scaricati 7 passi in 15 s (errori 0); continui fino a +43 h
+  scaricati 5 passi in 23 s (errori 0); continui fino a +48 h
+  scaricati 8 passi in 17 s (errori 0); continui fino a +56 h
+  scaricati 7 passi in 15 s (errori 0); continui fino a +63 h
+  scaricati 8 passi in 16 s (errori 0); continui fino a +71 h
+  scaricati 7 passi in 16 s (errori 0); continui fino a +78 h
+  scritti 49 riquadri, passi fino a +78 h
+  pubblicato su dati-icon
+  scaricati 7 passi in 17 s (errori 0); continui fino a +99 h
+  scaricati 6 passi in 15 s (errori 0); continui fino a +117 h
+  scaricati 2 passi in 8 s (errori 0); continui fino a +123 h
+  scritti 49 riquadri, passi fino a +123 h
+  pubblicato su dati-icon
+  scaricati 6 passi in 16 s (errori 0); continui fino a +141 h
+  scaricati 2 passi in 8 s (errori 0); continui fino a +147 h
+  scaricati 3 passi in 8 s (errori 0); continui fino a +156 h
+  scaricati 3 passi in 8 s (errori 0); continui fino a +165 h
+  scaricati 5 passi in 16 s (errori 0); continui fino a +180 h
+  scritti 49 riquadri, passi fino a +180 h
+  pubblicato su dati-icon
