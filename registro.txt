@@ -1,0 +1,35 @@
+ciclo 20261219 06Z: parto
+  scaricati 209 passi in 67 s (errori 0); continui fino a +384 h
+  scritti 49 riquadri, passi fino a +384 h
+  pubblicato su dati-gfs
+ciclo 20261219 12Z: parto
+  scaricati 9 passi in 5 s (errori 0); continui fino a +8 h
+  scaricati 5 passi in 3 s (errori 0); continui fino a +13 h
+  scaricati 34 passi in 12 s (errori 0); continui fino a +47 h
+  scritti 49 riquadri, passi fino a +47 h
+  pubblicato su dati-gfs
+  scaricati 15 passi in 5 s (errori 0); continui fino a +62 h
+  scaricati 57 passi in 20 s (errori 0); continui fino a +119 h
+  scritti 49 riquadri, passi fino a +119 h
+  pubblicato su dati-gfs
+  scaricati 3 passi in 3 s (errori 0); continui fino a +126 h
+  scritti 49 riquadri, passi fino a +126 h
+  pubblicato su dati-gfs
+  scaricati 4 passi in 3 s (errori 0); continui fino a +138 h
+  scaricati 1 passi in 3 s (errori 0); continui fino a +141 h
+  scaricati 3 passi in 9 s (errori 0); continui fino a +150 h
+  scaricati 21 passi in 8 s (errori 0); continui fino a +213 h
+  scaricati 2 passi in 3 s (errori 0); continui fino a +219 h
+  scaricati 4 passi in 3 s (errori 0); continui fino a +231 h
+  scaricati 2 passi in 3 s (errori 0); continui fino a +237 h
+  scaricati 3 passi in 3 s (errori 0); continui fino a +246 h
+  scritti 49 riquadri, passi fino a +246 h
+  pubblicato su dati-gfs
+  scaricati 1 passi in 3 s (errori 0); continui fino a +249 h
+  scaricati 19 passi in 8 s (errori 0); continui fino a +306 h
+  scaricati 3 passi in 3 s (errori 0); continui fino a +315 h
+  scaricati 4 passi in 3 s (errori 0); continui fino a +327 h
+  scaricati 4 passi in 3 s (errori 0); continui fino a +339 h
+  scaricati 15 passi in 6 s (errori 0); continui fino a +384 h
+  scritti 49 riquadri, passi fino a +384 h
+  pubblicato su dati-gfs
