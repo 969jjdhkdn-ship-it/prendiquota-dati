@@ -1,0 +1,48 @@
+{
+  "titolo": "Seconda parte della perturbazione: neve sulle Alpi e piogge sparse in pianura tra sabato sera e domenica",
+  "emesso": "2026-12-19T12:20:00+01:00",
+  "scade_ore": 24,
+  "firma": "Prendi Quota",
+  "sigla": "Bollettino sabato sera e domenica 20 dicembre",
+  "righe": [
+    "Dopo qualche schiarita al mattino, nel pomeriggio di sabato 19 la nuvolosità aumenta sul Nord-Ovest fino a coprire il cielo. Il motivo sta in quota: una profonda depressione, con il minimo di circa 975 hPa tra la Manica e la Francia, richiama dall'Atlantico aria umida da sud-ovest verso le Alpi. È la seconda parte della perturbazione di questi giorni: la prima è passata, questa arriva nelle prossime 24 ore ed è più breve.",
+    {
+      "immagine": 0
+    },
+    "Le prime piogge deboli arrivano tra il tardo pomeriggio e la sera su Verbano, Valsesia, Novarese, Vercellese e Alessandrino. Durante la notte i fenomeni si intensificano, soprattutto sul Verbano-Cusio-Ossola, sul Novarese e sul Vercellese, e poi si esauriscono verso la fine della notte su domenica 20.",
+    "Quantità molto diverse da zona a zona. Sul basso Torinese, sul Cuneese e sull'Astigiano ci aspettiamo poco o niente, da 0 a 5 mm. Sulla pianura tra Novarese e Vercellese si arriva a 10-20 mm. Si superano i 20-30 mm sul Verbano-Cusio-Ossola e sull'Appennino di confine, dove le correnti da sud-ovest salgono incontrando i rilievi. Nelle Alpi Marittime una parte della pioggia resta bloccata dalle montagne, e per questo i valori sono più bassi.",
+    {
+      "immagine": 1
+    },
+    "Sulle Alpi cade neve, anche fitta e a tratti a rovesci, tra Monviso, Val Chisone, alta Val di Susa, Valli di Lanzo, alta Val Orco e Valsesia-Ossola. Indicativamente 10-20 cm sopra i 1500 metri e fino a 30 cm oltre i 1700-2000 metri, nelle zone più favorite.",
+    "La quota neve è il punto delicato: cambia molto da valle a valle. In generale sta sopra gli 800-1500 metri. Con le precipitazioni più intense l'aria si raffredda per l'evaporazione della pioggia, e tra Valsesia e fondovalle ossolano può scendere a 400-600 metri con neve umida e pesante. Sull'alta Val di Susa può arrivare a 600-800 metri. Verso Alpi Liguri e Marittime, invece, l'aria è più mite e la quota sale fino a 1700-2000 metri.",
+    "Lo zero termico, secondo il nostro ICON-D2, resta basso dove la precipitazione è più intensa. Nella serata di sabato sta intorno a 1200-1600 metri sul Torinese, sul Biellese e verso il Lago Maggiore, mentre sul resto del Nord è molto più alto: 1900-2600 metri tra Lombardia, Veneto e Liguria, e fino a 2800 metri sull'Appennino emiliano. Verso le 4 di domenica scende ancora a 1600-1800 metri solo sulle Alpi occidentali e sulle alte valli piemontesi. Su quasi tutto il resto del Nord torna sopra i 2000 metri.",
+    {
+      "immagine": 2
+    },
+    "Cosa fare. Chi deve muoversi in montagna nella notte e domenica mattina metta in conto neve umida a quote medio-basse, con possibili disagi sulle strade di fondovalle. In pianura la pioggia è debole e bagna poco, ma sul Novarese e sul Vercellese può essere insistente durante la notte. Dal mattino di domenica le precipitazioni cessano. I modelli sono d'accordo sul quadro, ma i dettagli, come la quota neve e il punto dove cade di più, possono cambiare di qualche decina di chilometri: guardate gli aggiornamenti. Per allerte e decisioni operative valgono i bollettini ufficiali di Protezione Civile e ARPA."
+  ],
+  "immagini": [
+    {
+      "meteociel": true,
+      "run": "2026121900",
+      "ore": 21,
+      "didascalia": "Geopotenziale a 500 hPa (colori) e pressione al suolo (linee), ECMWF, ore 22 di sabato 19 dicembre"
+    },
+    {
+      "modello": "icond2",
+      "tipo": "pioggia",
+      "reg": "piemonte",
+      "passo": 21,
+      "didascalia": "Pioggia accumulata fino alle 7 di domenica 20 dicembre (ICON-D2)"
+    },
+    {
+      "modello": "icond2",
+      "tipo": "zero",
+      "reg": "nord",
+      "passo": 12,
+      "didascalia": "Quota dello zero termico, sabato 19 dicembre alle 22 (ICON-D2)"
+    }
+  ],
+  "nota": "Quadro ricavato dai modelli ICON-D2 (DWD, dati aperti) ed ECMWF e confrontato con i bollettini regionali del 19 dicembre. Carta a 500 hPa: © Meteociel, fonte ECMWF. Sono previsioni di modello, non misure."
+}
