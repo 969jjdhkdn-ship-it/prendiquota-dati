@@ -1,0 +1,400 @@
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 13 s
+=== giro 6 alle 17:38 UTC ===
+item 20261219-ch: 212 file RZC
+  ultimo fotogramma: 19/12 17:35 UTC
+fotogrammi da scaricare: 24 (da 15:40Z a 17:35Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 15.6 mm/h, pixel con pioggia 98030
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 14 s
+=== giro 7 alle 17:42 UTC ===
+item 20261219-ch: 213 file RZC
+  ultimo fotogramma: 19/12 17:40 UTC
+fotogrammi da scaricare: 24 (da 15:45Z a 17:40Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 17.6 mm/h, pixel con pioggia 96603
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 15 s
+=== giro 8 alle 17:45 UTC ===
+item 20261219-ch: 213 file RZC
+  ultimo fotogramma: 19/12 17:40 UTC
+fotogrammi da scaricare: 24 (da 15:45Z a 17:40Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 17.6 mm/h, pixel con pioggia 96603
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 15 s
+=== giro 9 alle 17:48 UTC ===
+item 20261219-ch: 214 file RZC
+  ultimo fotogramma: 19/12 17:45 UTC
+fotogrammi da scaricare: 24 (da 15:50Z a 17:45Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 13.5 mm/h, pixel con pioggia 97364
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 14 s
+=== giro 10 alle 17:51 UTC ===
+item 20261219-ch: 215 file RZC
+  ultimo fotogramma: 19/12 17:50 UTC
+fotogrammi da scaricare: 24 (da 15:55Z a 17:50Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 15.6 mm/h, pixel con pioggia 98329
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 18 s
+=== giro 11 alle 17:55 UTC ===
+item 20261219-ch: 215 file RZC
+  ultimo fotogramma: 19/12 17:50 UTC
+fotogrammi da scaricare: 24 (da 15:55Z a 17:50Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 15.6 mm/h, pixel con pioggia 98329
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 13 s
+=== giro 12 alle 17:58 UTC ===
+item 20261219-ch: 216 file RZC
+  ultimo fotogramma: 19/12 17:55 UTC
+fotogrammi da scaricare: 24 (da 16:00Z a 17:55Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 14.9 mm/h, pixel con pioggia 97553
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 13 s
+=== giro 13 alle 18:01 UTC ===
+item 20261219-ch: 217 file RZC
+  ultimo fotogramma: 19/12 18:00 UTC
+fotogrammi da scaricare: 24 (da 16:05Z a 18:00Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 15.1 mm/h, pixel con pioggia 97249
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 14 s
+=== giro 14 alle 18:05 UTC ===
+item 20261219-ch: 217 file RZC
+  ultimo fotogramma: 19/12 18:00 UTC
+fotogrammi da scaricare: 24 (da 16:05Z a 18:00Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 15.1 mm/h, pixel con pioggia 97249
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 14 s
+=== giro 15 alle 18:08 UTC ===
+item 20261219-ch: 218 file RZC
+  ultimo fotogramma: 19/12 18:05 UTC
+fotogrammi da scaricare: 24 (da 16:10Z a 18:05Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 17.7 mm/h, pixel con pioggia 97306
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 12 s
+=== giro 16 alle 18:11 UTC ===
+item 20261219-ch: 219 file RZC
+  ultimo fotogramma: 19/12 18:10 UTC
+fotogrammi da scaricare: 24 (da 16:15Z a 18:10Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 17.5 mm/h, pixel con pioggia 98226
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 15 s
+=== giro 17 alle 18:14 UTC ===
+item 20261219-ch: 219 file RZC
+  ultimo fotogramma: 19/12 18:10 UTC
+fotogrammi da scaricare: 24 (da 16:15Z a 18:10Z)
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  matrice (640, 710), quantita RATE, gain 1.0 offset 0.0, geo {'xsize': np.int64(710), 'ysize': np.int64(640), 'xscale': np.float64(1000.0), 'yscale': np.float64(1000.0), 'projdef': '+proj=somerc +lat_0=46.95240555555556 +lon_0=7.439583333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs'}
+  angolo in alto a sinistra dal file -> E 2255003 N 1479996 (standard: 2255000, 1480000)
+  immagine 804 x 708 pixel, limiti lat 43.631..49.466 lon 2.800..12.448
+  primo fotogramma: max 17.5 mm/h, pixel con pioggia 98226
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+  dati grezzi: tipo >f8, forma (640, 710), min nan, max nan
+fatto: 24 fotogrammi in 4 s
