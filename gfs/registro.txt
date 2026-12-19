@@ -1,0 +1,2 @@
+18:06:12 ciclo 20261219 12Z: parto
+18:07:04   scaricati 209 passi in 31 s (errori 0); continui fino a +384 h
