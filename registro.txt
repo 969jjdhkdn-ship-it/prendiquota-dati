@@ -1,0 +1,54 @@
+ora italiana: 2026-12-20 07:54
+ultimo CUM24: 2026-12-20 06:30Z
+CUM24 per la mezzanotte italiana del 2026-12-20 (2026-12-19 23Z): ok 1952 KB
+CUM24 per la mezzanotte italiana del 2026-12-19 (2026-12-18 23Z): ok 1719 KB
+CUM24 per la mezzanotte italiana del 2026-12-18 (2026-12-17 23Z): ok 897 KB
+CUM24 per la mezzanotte italiana del 2026-12-17 (2026-12-16 23Z): ok 66 KB
+CUM24 per la mezzanotte italiana del 2026-12-16 (2026-12-15 23Z): ok 254 KB
+CUM24 per la mezzanotte italiana del 2026-12-15 (2026-12-14 23Z): ok 748 KB
+CUM24 per la mezzanotte italiana del 2026-12-14 (2026-12-13 23Z): ok 527 KB
+CUM24 per la mezzanotte italiana del 2026-12-13 (2026-12-12 23Z): ok 698 KB
+CUM24 per la mezzanotte italiana del 2026-12-12 (2026-12-11 23Z): ok 1603 KB
+CUM24 per la mezzanotte italiana del 2026-12-11 (2026-12-10 23Z): ok 611 KB
+CUM24 per la mezzanotte italiana del 2026-12-10 (2026-12-09 23Z): ok 418 KB
+CUM24 per la mezzanotte italiana del 2026-12-09 (2026-12-08 23Z): ok 222 KB
+CUM24 per la mezzanotte italiana del 2026-12-08 (2026-12-07 23Z): ok 251 KB
+CUM24 per la mezzanotte italiana del 2026-12-07 (2026-12-06 23Z): ok 221 KB
+CUM24 per la mezzanotte italiana del 2026-12-06 (2026-12-05 23Z): ok 57 KB
+CUM24 per la mezzanotte italiana del 2026-12-05 (2026-12-04 23Z): ok 88 KB
+CUM24 per la mezzanotte italiana del 2026-12-04 (2026-12-03 23Z): ok 102 KB
+CUM24 per la mezzanotte italiana del 2026-12-03 (2026-12-02 23Z): ok 266 KB
+CUM24 per la mezzanotte italiana del 2026-12-02 (2026-12-01 23Z): ok 513 KB
+CUM24 per la mezzanotte italiana del 2026-12-01 (2026-11-30 23Z): ok 254 KB
+CUM24 per la mezzanotte italiana del 2026-11-30 (2026-11-29 23Z): ok 326 KB
+CUM24 per la mezzanotte italiana del 2026-11-29 (2026-11-28 23Z): ok 1005 KB
+CUM24 per la mezzanotte italiana del 2026-11-28 (2026-11-27 23Z): ok 1266 KB
+CUM24 per la mezzanotte italiana del 2026-11-27 (2026-11-26 23Z): ok 2362 KB
+CUM24 per la mezzanotte italiana del 2026-11-26 (2026-11-25 23Z): ok 2289 KB
+CUM24 per la mezzanotte italiana del 2026-11-25 (2026-11-24 23Z): ok 767 KB
+CUM24 per la mezzanotte italiana del 2026-11-24 (2026-11-23 23Z): ok 914 KB
+CUM24 per la mezzanotte italiana del 2026-11-23 (2026-11-22 23Z): ok 1784 KB
+CUM24 per la mezzanotte italiana del 2026-11-22 (2026-11-21 23Z): ok 343 KB
+CUM24 per la mezzanotte italiana del 2026-11-21 (2026-11-20 23Z): ok 531 KB
+CUM24 per la mezzanotte italiana del 2026-11-20 (2026-11-19 23Z): ok 1987 KB
+CUM24 per la mezzanotte italiana del 2026-11-19 (2026-11-18 23Z): ok 954 KB
+CUM24 per la mezzanotte italiana del 2026-11-18 (2026-11-17 23Z): ok 1611 KB
+CUM24 per la mezzanotte italiana del 2026-11-17 (2026-11-16 23Z): ok 1725 KB
+CUM24 per la mezzanotte italiana del 2026-11-16 (2026-11-15 23Z): ok 1934 KB
+CUM24 per la mezzanotte italiana del 2026-11-15 (2026-11-14 23Z): ok 1045 KB
+CUM24 per la mezzanotte italiana del 2026-11-14 (2026-11-13 23Z): ok 1576 KB
+CUM24 per la mezzanotte italiana del 2026-11-13 (2026-11-12 23Z): ok 2291 KB
+CUM24 per la mezzanotte italiana del 2026-11-12 (2026-11-11 23Z): ok 1044 KB
+CUM24 per la mezzanotte italiana del 2026-11-11 (2026-11-10 23Z): ok 1983 KB
+CUM24 per la mezzanotte italiana del 2026-11-10 (2026-11-09 23Z): ok 1128 KB
+CUM24 con 7 minuti di scarto (2 giorni fa): ok 897 KB
+prodotto CUM1: no (API radar: HTTP Error 404: Not Found)
+prodotto CUM3 esiste, ultimo: 2026-12-20 06:30Z
+prodotto CUM6 esiste, ultimo: 2026-12-20 06:30Z
+prodotto CUM12 esiste, ultimo: 2026-12-20 06:30Z
+prodotto CUM24 esiste, ultimo: 2026-12-20 06:30Z
+prodotto CUM48: no (API radar: HTTP Error 404: Not Found)
+prodotto CUM72: no (API radar: HTTP Error 404: Not Found)
+prodotto SRI esiste, ultimo: 2026-12-20 06:45Z
+prodotto SRT1 esiste, ultimo: 2026-12-20 06:45Z
+prodotto SRT24: no (API radar: HTTP Error 404: Not Found)
