@@ -1,0 +1,45 @@
+name: Pioggia delle reti amatoriali (stima oraria)
+
+# Un lavoro lungo (circa 55 minuti): ogni 15 minuti aggiorna la pioggia oraria stimata e alla fine rilancia se stesso.
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: pioggia-reti
+  cancel-in-progress: false
+
+jobs:
+  accumulo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Aggiorna la pioggia ogni 15 minuti per circa 55 minuti
+        run: |
+          git config --global user.name "pioggia-bot"
+          git config --global user.email "pioggia-bot@users.noreply.github.com"
+          rm -rf stato && mkdir stato
+          curl -sf "https://raw.githubusercontent.com/${{ github.repository }}/dati-pioggia-reti/stato-pioggia.json" -o stato/stato-pioggia.json || echo "nessuno stato precedente"
+          for i in 1 2 3 4; do
+            python accumula_pioggia.py stato/stato-pioggia.json || echo "lettura fallita, riprovo al prossimo giro"
+            if [ -s stato/stato-pioggia.json ]; then
+              ( cd stato && rm -rf .git && git init -q -b nuovo && git add -A && git commit -qm "Pioggia reti" \
+                && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" \
+                && git push -f -q origin nuovo:dati-pioggia-reti ) || echo "pubblicazione fallita"
+            fi
+            [ "$i" = "4" ] || sleep 840
+          done
+      - name: Rilancia il prossimo giro
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pioggia-reti.yml --repo "${{ github.repository }}" || echo "rilancio non riuscito, ci pensa il programma orario"
