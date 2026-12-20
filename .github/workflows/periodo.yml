@@ -1,0 +1,43 @@
+name: Cartine pioggia per periodo (riepilogo)
+
+# Ogni 6 ore controlla se ci sono giorni nuovi e disegna solo le cartine che mancano.
+on:
+  schedule:
+    - cron: '25 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: periodo
+  cancel-in-progress: false
+
+jobs:
+  periodo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa i pacchetti
+        run: pip install numpy scipy pillow matplotlib rasterio
+      - name: Scarica le cartine gia' fatte
+        run: |
+          rm -rf uscita-periodo
+          git clone -q --depth 1 --branch dati-periodo "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" uscita-periodo || mkdir uscita-periodo
+      - name: Disegna le cartine nuove
+        run: python mappe_periodo.py uscita-periodo
+      - name: Pubblica
+        run: |
+          cd uscita-periodo
+          rm -rf .git
+          git init -q -b nuovo
+          git config user.name "periodo-bot"
+          git config user.email "periodo-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Cartine per periodo"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f -q origin nuovo:dati-periodo
