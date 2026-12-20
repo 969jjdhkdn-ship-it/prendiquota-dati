@@ -1,0 +1,48 @@
+name: Cartine pioggia per periodo (regioni)
+
+# Come "Cartine pioggia per periodo", ma per le regioni: ultimi 7 giorni, periodi fino a 4 giorni.
+on:
+  schedule:
+    - cron: '40 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  regioni:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        gruppo: [reg1, reg2]
+    concurrency:
+      group: periodo-${{ matrix.gruppo }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa i pacchetti
+        run: pip install numpy scipy pillow matplotlib rasterio
+      - name: Scarica le cartine gia' fatte
+        run: |
+          rm -rf uscita-periodo
+          git clone -q --depth 1 --branch dati-periodo-${{ matrix.gruppo }} "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" uscita-periodo || mkdir uscita-periodo
+      - name: Disegna le cartine nuove
+        env:
+          PQ_GRUPPO: ${{ matrix.gruppo }}
+        run: python mappe_periodo.py uscita-periodo
+      - name: Pubblica
+        run: |
+          cd uscita-periodo
+          rm -rf .git
+          git init -q -b nuovo
+          git config user.name "periodo-bot"
+          git config user.email "periodo-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Cartine per periodo ${{ matrix.gruppo }}"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f -q origin nuovo:dati-periodo-${{ matrix.gruppo }}
