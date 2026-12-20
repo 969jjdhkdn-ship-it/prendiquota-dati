@@ -1,0 +1,33 @@
+name: Prova storico radar DPC
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa i pacchetti
+        run: pip install numpy scipy pillow matplotlib rasterio
+      - name: Prova
+        run: python prova_dpc_storia.py 2>&1 | tee registro.txt
+      - name: Salva il registro (leggibile da chiunque)
+        if: always()
+        run: |
+          mkdir -p /tmp/log && cp registro.txt /tmp/log/ 2>/dev/null || echo "nessun registro" > /tmp/log/registro.txt
+          cd /tmp/log
+          git init -q -b nuovo
+          git config user.name "prova-bot"
+          git config user.email "prova-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Registro prova DPC"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f -q origin nuovo:log-dpc
