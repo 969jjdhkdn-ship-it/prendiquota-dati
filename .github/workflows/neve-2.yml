@@ -1,0 +1,43 @@
+name: Neve al suolo (nivometri)
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: neve
+  cancel-in-progress: false
+
+jobs:
+  neve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Raccogli la neve dai nivometri
+        run: |
+          export PYTHONUNBUFFERED=1
+          python raccogli_neve.py uscita-neve 2>&1 | tee registro.txt
+      - name: Disegna le cartine della neve
+        continue-on-error: true
+        run: |
+          export PYTHONUNBUFFERED=1
+          python -m pip install --quiet numpy scipy pillow matplotlib
+          python mappe_neve.py uscita-neve 2>&1 | tee -a registro.txt
+      - name: Pubblica
+        run: |
+          cd uscita-neve
+          git init -q -b nuovo
+          git config user.name "neve-bot"
+          git config user.email "neve-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Neve"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin nuovo:dati-neve
