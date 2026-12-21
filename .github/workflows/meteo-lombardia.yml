@@ -1,0 +1,39 @@
+name: Mappa meteo emoji Lombardia
+
+# Lavoro leggero (pochi secondi): legge i tile gia' pubblicati da "Dati ICON-D2 diretti dal DWD"
+# (ramo dati-icond2pt) e ne ricava un piccolo JSON con un'emoji per provincia/fascia oraria,
+# pubblicato sul ramo dati-meteo-lombardia.
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meteo-lombardia
+  cancel-in-progress: true
+
+jobs:
+  meteo-lombardia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa numpy
+        run: python -m pip install --upgrade pip numpy
+      - name: Prepara la cartella di pubblicazione
+        run: |
+          mkdir uscita-meteo-lombardia
+          cd uscita-meteo-lombardia
+          git init -q -b dati-meteo-lombardia
+          git config user.name "meteo-lombardia-bot"
+          git config user.email "meteo-lombardia-bot@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git fetch --depth 1 origin dati-meteo-lombardia; then git checkout -q -B dati-meteo-lombardia FETCH_HEAD; fi
+      - name: Calcola la mappa e pubblica
+        run: python mappa_meteo_lombardia.py uscita-meteo-lombardia
