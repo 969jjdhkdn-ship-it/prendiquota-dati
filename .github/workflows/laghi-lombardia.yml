@@ -1,0 +1,29 @@
+name: Laghi Lombardia (da aggiornare raramente)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  laghi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scarica i contorni dei laghi da OpenStreetMap
+        run: python scarica_laghi.py
+      - name: Pubblica laghi.json
+        run: |
+          cd uscita
+          git init -q -b nuovo
+          git config user.name "dati-bot"
+          git config user.email "dati-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Aggiorna contorni laghi Lombardia (OpenStreetMap)"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin nuovo:dati-laghi
