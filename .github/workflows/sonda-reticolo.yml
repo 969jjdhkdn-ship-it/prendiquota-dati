@@ -1,0 +1,30 @@
+name: Sonda reticolo idrografico Lombardia (solo una volta)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scarica il reticolo e controlla licenza e contenuto
+        run: python sonda_reticolo.py
+      - name: Pubblica il rapporto (non i file cartografici, troppo grandi)
+        run: |
+          rm -rf reticolo
+          cd uscita-sonda
+          git init -q -b nuovo
+          git config user.name "sonda-bot"
+          git config user.email "sonda-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Rapporto sonda reticolo idrografico"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin nuovo:dati-sonda-reticolo
