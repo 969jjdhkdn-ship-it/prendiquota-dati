@@ -1,0 +1,1844 @@
+{
+ "generato": "2026-12-22T09:30Z",
+ "dataset_misure": "647i-nhxk",
+ "dataset_sensori": "nf78-nj6b",
+ "tipologie_viste": {
+  "Velocità Vento": 155,
+  "Temperatura": 309,
+  "Precipitazione": 325,
+  "Direzione Vento": 155,
+  "Livello Idrometrico": 86,
+  "Altezza Neve": 57,
+  "Umidità Relativa": 220,
+  "Portata fiume": 35,
+  "Radiazione Globale": 120
+ },
+ "numero_stazioni_idriche": 80,
+ "numero_sensori_idrici": 115,
+ "numero_sensori_con_lettura": 111,
+ "stazioni": [
+  {
+   "nome": "Valfurva Confinale",
+   "provincia": "SO",
+   "comune": null,
+   "lat": 46.44292,
+   "lon": 10.470188,
+   "quota": 2300.0,
+   "sensori": [
+    {
+     "idsensore": "19881",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 16.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Lainate Sp 109",
+   "provincia": "MI",
+   "comune": null,
+   "lat": 45.57409116,
+   "lon": 9.04819014,
+   "quota": 160.0,
+   "sensori": [
+    {
+     "idsensore": "22525",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 1.29,
+     "ultima_data": "2026-12-22T07:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "30523",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 11.0,
+     "ultima_data": "2026-12-22T07:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Bosisio Parini Imbarcadero",
+   "provincia": "LC",
+   "comune": null,
+   "lat": 45.80353008,
+   "lon": 9.28691933,
+   "quota": 266.0,
+   "sensori": [
+    {
+     "idsensore": "14170",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 78.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Pizzighettone Ponte Trento E Trieste",
+   "provincia": "CR",
+   "comune": null,
+   "lat": 45.18635161,
+   "lon": 9.77927456,
+   "quota": 47.0,
+   "sensori": [
+    {
+     "idsensore": "8394",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -41.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Olginate S.Maria Lavello",
+   "provincia": "LC",
+   "comune": null,
+   "lat": 45.78944383,
+   "lon": 9.43014467,
+   "quota": 198.0,
+   "sensori": [
+    {
+     "idsensore": "10805",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 70.389,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "8383",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 121.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Mezzana Bigli Passerella",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 45.06448268,
+   "lon": 8.87706861,
+   "quota": 76.0,
+   "sensori": [
+    {
+     "idsensore": "22534",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 51.18,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "17578",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 43.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Capriolo Sp12",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.6478065,
+   "lon": 9.91612981,
+   "quota": 178.0,
+   "sensori": [
+    {
+     "idsensore": "8143",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -189.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22078",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 6.551,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Oggiono Lungolago",
+   "provincia": "LC",
+   "comune": null,
+   "lat": 45.79911256,
+   "lon": 9.35446243,
+   "quota": 226.0,
+   "sensori": [
+    {
+     "idsensore": "8043",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -25.0,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Bovegno Ponte Zigole",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.78138436,
+   "lon": 10.26318272,
+   "quota": 572.0,
+   "sensori": [
+    {
+     "idsensore": "22077",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 6.509,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "8141",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -61.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Cavaria Con Premezzo V. Cantalupa",
+   "provincia": "VA",
+   "comune": null,
+   "lat": 45.68949617,
+   "lon": 8.80769797,
+   "quota": 274.0,
+   "sensori": [
+    {
+     "idsensore": "9087",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 30.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22517",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 0.623,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Teglio S. Giacomo",
+   "provincia": "SO",
+   "comune": null,
+   "lat": 46.15827664,
+   "lon": 10.03847892,
+   "quota": 357.0,
+   "sensori": [
+    {
+     "idsensore": "22520",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 24.181,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "14129",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 1.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Isola S.Antonio Ss 211",
+   "provincia": "AL",
+   "comune": null,
+   "lat": 45.03596417,
+   "lon": 8.82221989,
+   "quota": 84.0,
+   "sensori": [
+    {
+     "idsensore": "8129",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 85.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Salerano Sul Lambro Sp115",
+   "provincia": "LO",
+   "comune": null,
+   "lat": 45.30034622,
+   "lon": 9.38073919,
+   "quota": 74.0,
+   "sensori": [
+    {
+     "idsensore": "22522",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 37.314,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "14310",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 140.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Spriana Ponte Sul Mallero",
+   "provincia": "SO",
+   "comune": null,
+   "lat": 46.21671208,
+   "lon": 9.86339675,
+   "quota": 645.0,
+   "sensori": [
+    {
+     "idsensore": "15",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 33.0,
+     "ultima_data": "2026-12-22T06:10:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Molteno Cimitero",
+   "provincia": "LC",
+   "comune": null,
+   "lat": 45.78301922,
+   "lon": 9.30710044,
+   "quota": 278.0,
+   "sensori": [
+    {
+     "idsensore": "9084",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 28.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22516",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 1.306,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Orio Litta V.Francigena",
+   "provincia": "LO",
+   "comune": null,
+   "lat": 45.16572079,
+   "lon": 9.53209985,
+   "quota": 63.0,
+   "sensori": [
+    {
+     "idsensore": "3092",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 368.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22537",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 78.371,
+     "ultima_data": "2026-12-22T07:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Chiavenna Inferno",
+   "provincia": "SO",
+   "comune": null,
+   "lat": 46.32543978,
+   "lon": 9.37652772,
+   "quota": 403.0,
+   "sensori": [
+    {
+     "idsensore": "22512",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 2.135,
+     "ultima_data": "2026-12-22T07:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "11988",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 3.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Calcinato Ponte Santa Maria",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.45587333,
+   "lon": 10.40336666,
+   "quota": 125.0,
+   "sensori": [
+    {
+     "idsensore": "17556",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 153.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Brembate Di Sopra Ponte Briolo",
+   "provincia": "BG",
+   "comune": null,
+   "lat": 45.71022186,
+   "lon": 9.58739228,
+   "quota": 260.0,
+   "sensori": [
+    {
+     "idsensore": "8128",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 160.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Gera Lario Fuentes",
+   "provincia": "CO",
+   "comune": null,
+   "lat": 46.15033242,
+   "lon": 9.41227503,
+   "quota": 199.0,
+   "sensori": [
+    {
+     "idsensore": "10797",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 51.811,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "8112",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 89.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Opera Ponte Matteotti",
+   "provincia": "MI",
+   "comune": null,
+   "lat": 45.37827173,
+   "lon": 9.19242615,
+   "quota": 98.0,
+   "sensori": [
+    {
+     "idsensore": "17498",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 117.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22531",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 11.618,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Castellanza C.So G. Matteotti",
+   "provincia": "VA",
+   "comune": null,
+   "lat": 45.60718181,
+   "lon": 8.90745369,
+   "quota": 206.0,
+   "sensori": [
+    {
+     "idsensore": "8118",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 62.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "10800",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 4.411,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Valmadrera Malgrate",
+   "provincia": "LC",
+   "comune": null,
+   "lat": 45.85586528,
+   "lon": 9.37463839,
+   "quota": 222.0,
+   "sensori": [
+    {
+     "idsensore": "8386",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 34.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Gavardo Sp 116",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.59235897,
+   "lon": 10.44108528,
+   "quota": 205.0,
+   "sensori": [
+    {
+     "idsensore": "10798",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 38.372,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "8110",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 85.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Bormio Ponte Sul  Frodolfo",
+   "provincia": "SO",
+   "comune": null,
+   "lat": 46.465111,
+   "lon": 10.372755,
+   "quota": 1250.0,
+   "sensori": [
+    {
+     "idsensore": "6",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm"
+    }
+   ]
+  },
+  {
+   "nome": "Cernobbio Ponte Nuovo",
+   "provincia": "CO",
+   "comune": null,
+   "lat": 45.83674293,
+   "lon": 9.06769274,
+   "quota": 205.0,
+   "sensori": [
+    {
+     "idsensore": "22528",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s"
+    },
+    {
+     "idsensore": "18264",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 109.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Milano V.Feltre",
+   "provincia": "MI",
+   "comune": null,
+   "lat": 45.49163405,
+   "lon": 9.24873914,
+   "quota": 119.0,
+   "sensori": [
+    {
+     "idsensore": "8125",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 78.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "10804",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 0.0,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Manerba Del Garda Dusano",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.543701,
+   "lon": 10.56663509,
+   "quota": 73.0,
+   "sensori": [
+    {
+     "idsensore": "32390",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 73.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Cremona Sp 10",
+   "provincia": "CR",
+   "comune": null,
+   "lat": 45.12838214,
+   "lon": 9.99470858,
+   "quota": 40.0,
+   "sensori": [
+    {
+     "idsensore": "8158",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -414.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Soncino V. Brescia",
+   "provincia": "CR",
+   "comune": null,
+   "lat": 45.3991695,
+   "lon": 9.89027567,
+   "quota": 87.0,
+   "sensori": [
+    {
+     "idsensore": "22028",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 32.032,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "8181",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 25.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Milano Niguarda",
+   "provincia": "MI",
+   "comune": null,
+   "lat": 45.52580195,
+   "lon": 9.1922242,
+   "quota": 139.0,
+   "sensori": [
+    {
+     "idsensore": "3118",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 25.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Vigevano Ss494",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 45.34248307,
+   "lon": 8.88066784,
+   "quota": 94.0,
+   "sensori": [
+    {
+     "idsensore": "22027",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 125.01,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22029",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -69.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Villanterio Via Roma",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 45.21629428,
+   "lon": 9.36159771,
+   "quota": 72.0,
+   "sensori": [
+    {
+     "idsensore": "5082",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 85.0,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Tirano Via Poschiavino",
+   "provincia": "SO",
+   "comune": null,
+   "lat": 46.20995305,
+   "lon": 10.1501359,
+   "quota": 416.0,
+   "sensori": [
+    {
+     "idsensore": "22532",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 0.28,
+     "ultima_data": "2026-12-22T05:50:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "17548",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 14.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Borgoforte Ss 12",
+   "provincia": "MN",
+   "comune": null,
+   "lat": 45.04534269,
+   "lon": 10.75581643,
+   "quota": 18.0,
+   "sensori": [
+    {
+     "idsensore": "8101",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 208.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Gambolò Via Roma",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 45.24779339,
+   "lon": 8.86333267,
+   "quota": 101.0,
+   "sensori": [
+    {
+     "idsensore": "22521",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 6.424,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "14301",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 48.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Costa Masnaga Lambrugo",
+   "provincia": "LC",
+   "comune": null,
+   "lat": 45.76310739,
+   "lon": 9.24923839,
+   "quota": 248.0,
+   "sensori": [
+    {
+     "idsensore": "8148",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 96.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22079",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s"
+    }
+   ]
+  },
+  {
+   "nome": "Lesmo Peregallo",
+   "provincia": "MB",
+   "comune": null,
+   "lat": 45.63518697,
+   "lon": 9.29910483,
+   "quota": 180.0,
+   "sensori": [
+    {
+     "idsensore": "8120",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 48.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "10803",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 12.919,
+     "ultima_data": "2026-12-22T05:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Montodine Ponte",
+   "provincia": "CR",
+   "comune": null,
+   "lat": 45.28307558,
+   "lon": 9.71119619,
+   "quota": 63.0,
+   "sensori": [
+    {
+     "idsensore": "8147",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -11.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Castiglione Olona V. Xxiv Maggio",
+   "provincia": "VA",
+   "comune": null,
+   "lat": 45.75870277,
+   "lon": 8.8661021,
+   "quota": 268.0,
+   "sensori": [
+    {
+     "idsensore": "22524",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 3.506,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "14624",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 65.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Gandellino Grabiasca",
+   "provincia": "BG",
+   "comune": null,
+   "lat": 46.00767519,
+   "lon": 9.94787769,
+   "quota": 738.0,
+   "sensori": [
+    {
+     "idsensore": "22518",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 2.492,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "9083",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 55.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Cene Ponte",
+   "provincia": "BG",
+   "comune": null,
+   "lat": 45.78420692,
+   "lon": 9.8215332,
+   "quota": 361.0,
+   "sensori": [
+    {
+     "idsensore": "22519",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 32.406,
+     "ultima_data": "2026-12-22T05:50:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "9082",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 20.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Lodi V. X Maggio",
+   "provincia": "LO",
+   "comune": null,
+   "lat": 45.31908319,
+   "lon": 9.50869728,
+   "quota": 64.0,
+   "sensori": [
+    {
+     "idsensore": "8114",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -126.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "10799",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 158.839,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Vistarino",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 45.19640116,
+   "lon": 9.31593125,
+   "quota": 73.0,
+   "sensori": [
+    {
+     "idsensore": "18261",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 206.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Sorico Ponte Del Passo",
+   "provincia": "CO",
+   "comune": null,
+   "lat": 46.17353887,
+   "lon": 9.40536414,
+   "quota": 201.0,
+   "sensori": [
+    {
+     "idsensore": "18298",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 39.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Biandronno Virginia",
+   "provincia": "VA",
+   "comune": null,
+   "lat": 45.81997424,
+   "lon": 8.71572947,
+   "quota": 238.0,
+   "sensori": [
+    {
+     "idsensore": "8034",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 10.0,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Idro Ss 237",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.7377015,
+   "lon": 10.46242047,
+   "quota": 388.0,
+   "sensori": [
+    {
+     "idsensore": "8107",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 827.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Sondrio Ponte Eifell",
+   "provincia": "SO",
+   "comune": null,
+   "lat": 46.17003911,
+   "lon": 9.86629046,
+   "quota": 300.0,
+   "sensori": [
+    {
+     "idsensore": "10794",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 3.865,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "16",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 27.0,
+     "ultima_data": "2026-12-22T06:10:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Seveso C.So Isonzo",
+   "provincia": "MB",
+   "comune": null,
+   "lat": 45.64224529,
+   "lon": 9.14525888,
+   "quota": 208.0,
+   "sensori": [
+    {
+     "idsensore": "22587",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 0.575,
+     "ultima_data": "2026-12-22T07:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22307",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -17.0,
+     "ultima_data": "2026-12-22T07:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Sermide E Felonica Sp 91",
+   "provincia": "MN",
+   "comune": null,
+   "lat": 45.01536422,
+   "lon": 11.28993625,
+   "quota": 10.0,
+   "sensori": [
+    {
+     "idsensore": "8154",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 418.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Arena Po Spessa",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 45.10170394,
+   "lon": 9.3459475,
+   "quota": 64.0,
+   "sensori": [
+    {
+     "idsensore": "8099",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -85.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Ottobiano Via Manzoni",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 45.14939126,
+   "lon": 8.83089984,
+   "quota": 93.0,
+   "sensori": [
+    {
+     "idsensore": "5080",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 107.0,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Como Viale Geno",
+   "provincia": "CO",
+   "comune": null,
+   "lat": 45.82025397,
+   "lon": 9.07990936,
+   "quota": 200.0,
+   "sensori": [
+    {
+     "idsensore": "8382",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 39.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Valdisotto Cepina",
+   "provincia": "SO",
+   "comune": null,
+   "lat": 46.42424006,
+   "lon": 10.3550932,
+   "quota": 1125.0,
+   "sensori": [
+    {
+     "idsensore": "1",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 23.0,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Pralboino Sp64",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.26835251,
+   "lon": 10.20935956,
+   "quota": 44.0,
+   "sensori": [
+    {
+     "idsensore": "18267",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 241.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Pavia Ss 35",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 45.18062204,
+   "lon": 9.14666412,
+   "quota": 71.0,
+   "sensori": [
+    {
+     "idsensore": "8546",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -333.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Caslino D'Erba V. 4 Novembre",
+   "provincia": "CO",
+   "comune": null,
+   "lat": 45.83539031,
+   "lon": 9.23237261,
+   "quota": 427.0,
+   "sensori": [
+    {
+     "idsensore": "8124",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 53.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "10802",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s"
+    }
+   ]
+  },
+  {
+   "nome": "Ranzanico Porto",
+   "provincia": "BG",
+   "comune": null,
+   "lat": 45.78568541,
+   "lon": 9.94465978,
+   "quota": 338.0,
+   "sensori": [
+    {
+     "idsensore": "8037",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 109.0,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Sesto Calende Alzaia",
+   "provincia": "VA",
+   "comune": null,
+   "lat": 45.72412028,
+   "lon": 8.63749207,
+   "quota": 58.0,
+   "sensori": [
+    {
+     "idsensore": "14024",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 11.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Luino V. Piero Chiara",
+   "provincia": "VA",
+   "comune": null,
+   "lat": 46.00414283,
+   "lon": 8.74272325,
+   "quota": 205.0,
+   "sensori": [
+    {
+     "idsensore": "8380",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -19.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Asola V. Carducci",
+   "provincia": "MN",
+   "comune": null,
+   "lat": 45.2205601,
+   "lon": 10.40760146,
+   "quota": 39.0,
+   "sensori": [
+    {
+     "idsensore": "11165",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 138.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22511",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 57.199,
+     "ultima_data": "2026-12-22T07:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Castello D'Agogna",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 45.24680044,
+   "lon": 8.70057165,
+   "quota": 106.0,
+   "sensori": [
+    {
+     "idsensore": "10789",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 157.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Voghera V. Cambiaso",
+   "provincia": "PV",
+   "comune": null,
+   "lat": 44.9902815,
+   "lon": 9.01750575,
+   "quota": 95.0,
+   "sensori": [
+    {
+     "idsensore": "8192",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 136.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Paderno Dugnano Palazzolo",
+   "provincia": "MI",
+   "comune": null,
+   "lat": 45.58280558,
+   "lon": 9.15897783,
+   "quota": 168.0,
+   "sensori": [
+    {
+     "idsensore": "8121",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -8.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Ponti Sul Mincio Monzambano",
+   "provincia": "MN",
+   "comune": null,
+   "lat": 45.39264211,
+   "lon": 10.706296,
+   "quota": 62.0,
+   "sensori": [
+    {
+     "idsensore": "22030",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 7.081,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "8384",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 36.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Colico Porto",
+   "provincia": "LC",
+   "comune": null,
+   "lat": 46.13749373,
+   "lon": 9.37081691,
+   "quota": 202.0,
+   "sensori": [
+    {
+     "idsensore": "8040",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 38.0,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Sondalo Le Prese",
+   "provincia": "SO",
+   "comune": null,
+   "lat": 46.35017633,
+   "lon": 10.35482008,
+   "quota": 950.0,
+   "sensori": [
+    {
+     "idsensore": "10793",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 2.167,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "3",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 39.0,
+     "ultima_data": "2026-12-22T06:10:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Manerbio V.Dante",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.35975344,
+   "lon": 10.14555158,
+   "quota": 60.0,
+   "sensori": [
+    {
+     "idsensore": "8210",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 147.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Sarnico V. Roma",
+   "provincia": "BG",
+   "comune": null,
+   "lat": 45.66594103,
+   "lon": 9.95688896,
+   "quota": 197.0,
+   "sensori": [
+    {
+     "idsensore": "8385",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 22.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Porlezza Via Porto Letizia",
+   "provincia": "CO",
+   "comune": null,
+   "lat": 46.03628012,
+   "lon": 9.11586721,
+   "quota": 272.0,
+   "sensori": [
+    {
+     "idsensore": "11099",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 64.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Camerata Cornello Via Orbrembo 37",
+   "provincia": "BG",
+   "comune": null,
+   "lat": 45.89852094,
+   "lon": 9.65846014,
+   "quota": 450.0,
+   "sensori": [
+    {
+     "idsensore": "9079",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 37.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22515",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 11.667,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Lavenone Galleria Agricoltori - Fiume",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.73501708,
+   "lon": 10.4506025,
+   "quota": 370.0,
+   "sensori": [
+    {
+     "idsensore": "8105",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 96.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Trescore Balneario V. Cherio",
+   "provincia": "BG",
+   "comune": null,
+   "lat": 45.69044264,
+   "lon": 9.84904342,
+   "quota": 251.0,
+   "sensori": [
+    {
+     "idsensore": "22324",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 46.0,
+     "ultima_data": "2026-12-22T07:00:00.000",
+     "stato": "VA"
+    },
+    {
+     "idsensore": "22588",
+     "tipo": "portata",
+     "tipologia_originale": "Portata fiume",
+     "unita": "m3/s",
+     "ultimo_valore": 4.234,
+     "ultima_data": "2026-12-22T07:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Rivolta D'Adda Monfalcone",
+   "provincia": "CR",
+   "comune": null,
+   "lat": 45.49294606,
+   "lon": 9.51537988,
+   "quota": 105.0,
+   "sensori": [
+    {
+     "idsensore": "17448",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 198.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Golasecca Miorina Misuratore",
+   "provincia": "VA",
+   "comune": null,
+   "lat": 45.69667041,
+   "lon": 8.64892962,
+   "quota": 198.0,
+   "sensori": [
+    {
+     "idsensore": "3062",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 215.0,
+     "ultima_data": "2026-12-22T06:00:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Cantù Asnago",
+   "provincia": "CO",
+   "comune": null,
+   "lat": 45.71853181,
+   "lon": 9.10037269,
+   "quota": 244.0,
+   "sensori": [
+    {
+     "idsensore": "8119",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 83.0,
+     "ultima_data": "2026-12-22T06:20:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Marcaria Argine Oglio",
+   "provincia": "MN",
+   "comune": null,
+   "lat": 45.11674983,
+   "lon": 10.52894192,
+   "quota": 27.0,
+   "sensori": [
+    {
+     "idsensore": "18270",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 309.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Darfo Boario Terme Cav. Vittorio Veneto",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 45.87654905,
+   "lon": 10.17358369,
+   "quota": 205.0,
+   "sensori": [
+    {
+     "idsensore": "14759",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 53.0,
+     "ultima_data": "2026-12-22T06:50:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Rivolta D'Adda Sp 4",
+   "provincia": "CR",
+   "comune": null,
+   "lat": 45.47610117,
+   "lon": 9.49827164,
+   "quota": 106.0,
+   "sensori": [
+    {
+     "idsensore": "14304",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": -141.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  },
+  {
+   "nome": "Capo Di Ponte V.Bona",
+   "provincia": "BS",
+   "comune": null,
+   "lat": 46.03038681,
+   "lon": 10.34189741,
+   "quota": 366.0,
+   "sensori": [
+    {
+     "idsensore": "14565",
+     "tipo": "livello",
+     "tipologia_originale": "Livello Idrometrico",
+     "unita": "cm",
+     "ultimo_valore": 65.0,
+     "ultima_data": "2026-12-22T06:40:00.000",
+     "stato": "VA"
+    }
+   ]
+  }
+ ]
+}
