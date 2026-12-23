@@ -1,0 +1,24 @@
+{
+  "titolo": "Vigilia e Natale con l'anticiclone: favonio e gobba termica al Nord",
+  "sigla": "Vigilia e Natale 2026",
+  "emesso": "2026-12-23T09:05Z",
+  "scade": "2026-12-26T17:00Z",
+  "firma": "Prendi Quota",
+  "righe": [
+    "Tra il 24 e il 25 dicembre un robusto promontorio anticiclonico subtropicale si distende sul Nord Italia. In quota un ramo della corrente a getto scavalca le Alpi da nord-ovest: è l'ingrediente classico del favonio ([scopri cos'è il favonio](favonio.html)).",
+    "Le isoterme a 850 hPa salgono fino a +5/+6°C sul Nord-Ovest, con punte locali vicine a +10°C sul Piemonte secondo ICON. Un'anomalia marcata per fine dicembre.",
+    { "immagine": 0 },
+    "Il favonio porterà temperature diffuse di 15-16°C al Nord, con punte più alte proprio nelle vallate alpine piemontesi esposte al vento di caduta: non sorprenderebbe vedere valori vicini ai 18-20°C nelle pianure pedemontane nel pomeriggio di Natale.",
+    { "immagine": 1 },
+    "Anche in Lombardia il favonio si farà sentire bene nelle valli alpine e prealpine (Valtellina, Val Chiavenna, alto Comasco, Lecchese), con massime diffuse di 13-15°C e punte di 16-17°C nei fondovalle più esposti; sulla bassa pianura lombarda, più lontana dagli sbocchi vallivi, l'effetto sarà invece marginale o assente.",
+    { "immagine": 2 },
+    "Dove il favonio non arriva, cioè nella bassa Pianura Padana lontano dagli sbocchi vallivi, resta il classico contrasto da alta pressione: nebbie e nubi basse persistenti, spesso molto spesse e a quote bassissime, che nelle ore più fredde possono ridurre parecchio la visibilità. Il bello (o il problema) di queste situazioni è il contrasto termico su distanze minime: bastano poche decine di chilometri per passare da zone battute dal favonio, con 18-20°C e cielo limpido, a zone di ristagno dove l'aria fredda resta intrappolata, con gelate estese anche diurne e minime sotto lo zero.",
+    "Non è una novità: una 'gobba natalizia' simile si è già vista a Natale 2019 (Torino, +17/+19°C di notte, il Natale più caldo da oltre 150 anni) e nel dicembre 2023, quando il 23 dicembre è diventato il giorno di dicembre più caldo dal 1958 in Piemonte, con favonio e +24°C al Nord per la prima volta in quel mese."
+  ],
+  "immagini": [
+    { "modello": "icond2", "tipo": "t850", "reg": "nord", "passo": 30, "didascalia": "Temperatura a 850 hPa, Vigilia di Natale" },
+    { "modello": "icond2", "tipo": "t850", "reg": "piemonte", "passo": 48, "didascalia": "Temperatura a 850 hPa sul Piemonte, giorno di Natale" },
+    { "modello": "icond2", "tipo": "t850", "reg": "lombardia", "passo": 48, "didascalia": "Temperatura a 850 hPa sulla Lombardia, giorno di Natale" }
+  ],
+  "nota": "Previsione a scopo divulgativo, non sostituisce le fonti ufficiali. Valori di temperatura e isoterme indicativi, da verificare sugli ultimi run dei modelli."
+}
