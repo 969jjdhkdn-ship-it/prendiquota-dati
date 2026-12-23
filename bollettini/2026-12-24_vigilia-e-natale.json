@@ -17,8 +17,8 @@
   ],
   "immagini": [
     { "modello": "icond2", "tipo": "t850", "reg": "nord", "passo": 30, "didascalia": "Temperatura a 850 hPa, Vigilia di Natale" },
-    { "modello": "icond2", "tipo": "t850", "reg": "piemonte", "passo": 48, "didascalia": "Temperatura a 850 hPa sul Piemonte, giorno di Natale" },
-    { "modello": "icond2", "tipo": "t850", "reg": "lombardia", "passo": 48, "didascalia": "Temperatura a 850 hPa sulla Lombardia, giorno di Natale" }
+    { "modello": "icond2", "tipo": "tmax48", "reg": "piemonte", "passo": 48, "didascalia": "Temperatura massima a 2 metri in Piemonte" },
+    { "modello": "icond2", "tipo": "tmax48", "reg": "lombardia", "passo": 48, "didascalia": "Temperatura massima a 2 metri in Lombardia" }
   ],
   "nota": "Previsione a scopo divulgativo, non sostituisce le fonti ufficiali. Valori di temperatura e isoterme indicativi, da verificare sugli ultimi run dei modelli."
 }
