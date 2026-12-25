@@ -1,0 +1,52 @@
+name: Storico temperatura
+
+# Ogni 10 minuti salva un piccolo scatto della temperatura delle stazioni,
+# in una cartella (ramo dati-storico-temperatura) che fa da archivio delle
+# ultime 24 ore: non tocca gli altri programmi che raccolgono le stazioni.
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: storico-temperatura
+  cancel-in-progress: false
+
+jobs:
+  scatto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Prepara la cartella dell'archivio
+        run: |
+          rm -rf /tmp/storico
+          if git ls-remote --exit-code --heads origin dati-storico-temperatura >/dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch dati-storico-temperatura \
+              "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/storico
+          else
+            mkdir -p /tmp/storico
+            ( cd /tmp/storico && git init -q -b dati-storico-temperatura )
+          fi
+
+      - name: Aggiungi lo scatto di adesso
+        run: python archivia_temperatura.py /tmp/storico
+
+      - name: Pubblica
+        run: |
+          cd /tmp/storico
+          git config user.name "storico-temperatura-bot"
+          git config user.email "storico-temperatura-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Scatto $(date -u +%H:%M)" || { echo "niente da salvare"; exit 0; }
+          git remote get-url origin >/dev/null 2>&1 || \
+            git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -q origin HEAD:dati-storico-temperatura
