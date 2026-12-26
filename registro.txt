@@ -1,0 +1,10 @@
+  ICON-D2 run 2026122621: ore consecutive fino a +48
+  griglia ICON-D2: 542040 punti totali, 82487 nella zona
+/home/runner/work/prendiquota-dati/prendiquota-dati/scarica_precipitazioni.py:111: RuntimeWarning: invalid value encountered in cast
+  q = np.clip(np.rint(d * 10), 0, 30000).astype(np.int16)
+  ICON-D2: 48 ore su 48
+  run AROME visti: ['2026-12-26T18:00:00Z', '2026-12-26T15:00:00Z', '2026-12-26T12:00:00Z', '2026-12-26T09:00:00Z']
+  run 2026-12-26T18:00:00Z: file continui fino a +-1 ore
+  run 2026-12-26T15:00:00Z: file continui fino a +51 ore
+  AROME: 42 ore su 42
+scritto precipitazioni.bin.gz: 0.36 MB, modelli ['icon', 'arome'], 48 ore da 2026-12-26T22:00Z, 51 s
