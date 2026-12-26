@@ -1,0 +1,5 @@
+  run AROME visti: ['2026-12-26T18:00:00Z', '2026-12-26T15:00:00Z', '2026-12-26T12:00:00Z', '2026-12-26T09:00:00Z']
+  run 2026-12-26T18:00:00Z: file continui fino a +-1 ore
+  run 2026-12-26T15:00:00Z: file continui fino a +51 ore
+run scelto: 2026-12-26T15:00:00Z · ore disponibili: 48
+gia' pubblicato (fino a +48 ore): non faccio niente
