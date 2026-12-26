@@ -1,0 +1,64 @@
+name: Cartine riepilogo giornaliero
+
+#
+# Il giro vero ogni 10 minuti arriva da una chiamata esterna a questo stesso
+# workflow (workflow_dispatch), perche' il cron di GitHub non e' abbastanza
+# preciso/affidabile per intervalli cosi' brevi. Il cron qui sotto resta solo
+# come rete di sicurezza (un giro ogni ora) nel caso la chiamata esterna si fermi.
+on:
+  schedule:
+    - cron: '9 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: riepilogo
+  cancel-in-progress: false
+
+jobs:
+  riepilogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installa i pacchetti
+        run: pip install numpy scipy pillow matplotlib rasterio
+      - name: Disegna le cartine
+        run: python mappe_riepilogo.py uscita-riepilogo
+      - name: Pubblica
+        run: |
+          cd uscita-riepilogo
+          git init -q -b nuovo
+          git config user.name "riepilogo-bot"
+          git config user.email "riepilogo-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Cartine riepilogo"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin nuovo:dati-riepilogo
+      - name: Prepara l'archivio storico (solo Lombardia)
+        run: |
+          rm -rf /tmp/storico-riep
+          if git ls-remote --exit-code --heads origin dati-storico-riepilogo >/dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch dati-storico-riepilogo \
+              "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/storico-riep
+          else
+            mkdir -p /tmp/storico-riep
+          fi
+      - name: Aggiungi il fotogramma di adesso allo storico
+        run: python archivia_riepilogo.py uscita-riepilogo /tmp/storico-riep lombardia
+      - name: Pubblica lo storico
+        run: |
+          cd /tmp/storico-riep
+          rm -rf .git
+          git init -q -b nuovo
+          git config user.name "riepilogo-bot"
+          git config user.email "riepilogo-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Storico cartine riepilogo"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin nuovo:dati-storico-riepilogo
