@@ -1,0 +1,46 @@
+17:37:15 run 20261226 15Z: parto
+17:37:19   griglia DWD ICON-D2: 542040 punti totali, 131634 nella zona
+17:38:38   scaricati 49 passi in 75 s (errori 0); continui fino a +48 h
+17:38:38   scritti 15 riquadri, passi fino a +48 h
+17:38:39   pubblicato su dati-icond2pt
+18:44:38 run 20261226 18Z: parto
+18:44:45   scaricati 1 passi in 5 s (errori 0); continui fino a +0 h
+18:46:29   scaricati 2 passi in 6 s (errori 0); continui fino a +2 h
+18:48:19   scaricati 5 passi in 12 s (errori 0); continui fino a +7 h
+18:48:19   scritti 15 riquadri, passi fino a +7 h
+18:48:21   pubblicato su dati-icond2pt
+18:50:15   scaricati 6 passi in 15 s (errori 0); continui fino a +13 h
+18:50:15   scritti 15 riquadri, passi fino a +13 h
+18:50:17   pubblicato su dati-icond2pt
+18:53:42   scaricati 4 passi in 6 s (errori 0); continui fino a +17 h
+18:55:31   scaricati 5 passi in 12 s (errori 0); continui fino a +22 h
+18:57:17   scaricati 4 passi in 7 s (errori 0); continui fino a +26 h
+18:57:17   scritti 15 riquadri, passi fino a +26 h
+18:57:20   pubblicato su dati-icond2pt
+18:59:09   scaricati 5 passi in 12 s (errori 0); continui fino a +31 h
+19:00:54   scaricati 2 passi in 6 s (errori 0); continui fino a +33 h
+19:02:44   scaricati 5 passi in 12 s (errori 0); continui fino a +38 h
+19:04:28   scaricati 4 passi in 6 s (errori 0); continui fino a +42 h
+19:06:18   scaricati 6 passi in 12 s (errori 0); continui fino a +48 h
+19:06:18   scritti 15 riquadri, passi fino a +48 h
+19:06:21   pubblicato su dati-icond2pt
+21:45:08 run 20261226 21Z: parto
+21:45:15   scaricati 1 passi in 5 s (errori 0); continui fino a +0 h
+21:47:06   scaricati 5 passi in 13 s (errori 0); continui fino a +5 h
+21:48:50   scaricati 3 passi in 6 s (errori 0); continui fino a +8 h
+21:48:50   scritti 15 riquadri, passi fino a +8 h
+21:48:52   pubblicato su dati-icond2pt
+21:50:53   scaricati 3 passi in 14 s (errori 0); continui fino a +11 h
+21:52:47   scaricati 7 passi in 13 s (errori 0); continui fino a +18 h
+21:52:47   scritti 15 riquadri, passi fino a +18 h
+21:52:49   pubblicato su dati-icond2pt
+21:54:32   scaricati 2 passi in 6 s (errori 0); continui fino a +20 h
+21:56:23   scaricati 6 passi in 12 s (errori 0); continui fino a +26 h
+21:56:23   scritti 15 riquadri, passi fino a +26 h
+21:56:25   pubblicato su dati-icond2pt
+21:58:14   scaricati 5 passi in 12 s (errori 0); continui fino a +31 h
+21:59:58   scaricati 1 passi in 6 s (errori 0); continui fino a +32 h
+22:01:43   scaricati 3 passi in 6 s (errori 0); continui fino a +35 h
+22:03:32   scaricati 7 passi in 12 s (errori 0); continui fino a +42 h
+22:05:20   scaricati 2 passi in 7 s (errori 0); continui fino a +44 h
+22:07:04   scaricati 4 passi in 6 s (errori 0); continui fino a +48 h
