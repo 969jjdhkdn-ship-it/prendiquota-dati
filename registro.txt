@@ -1,0 +1,3 @@
+  run temperatura: ['2026122606', '2026122609', '2026122612', '2026122615', '2026122618', '2026122621']
+ultimo run completo: 2026122621 · variabili: ['limneve', 'neve_c', 'neve_g', 'pioggia', 'raff', 't2m', 't850', 'u10', 'u850', 'v10', 'v850', 'zero']
+gia' pubblicato: non faccio niente
