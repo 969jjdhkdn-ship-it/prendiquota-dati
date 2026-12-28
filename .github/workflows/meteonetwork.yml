@@ -1,0 +1,49 @@
+name: Stazioni MeteoNetwork (API ufficiale)
+
+# Le stazioni MeteoNetwork arrivano ora dalla loro API ufficiale (token BULK),
+# non piu' dalla pagina di ilmeteo.it. Girone lungo che le aggiorna ogni 2 minuti
+# per circa 54 minuti e poi si rilancia da solo: non dipende dagli orari di GitHub,
+# che a cadenze cosi' strette non sono affidabili.
+on:
+  schedule:
+    - cron: '17 * * * *'  # rete di sicurezza, un giro ogni ora
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: meteonetwork
+  cancel-in-progress: false
+
+jobs:
+  meteonetwork:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      METEONETWORK_TOKEN: ${{ secrets.METEONETWORK_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Leggi le stazioni MeteoNetwork ogni 2 minuti per circa 54 minuti
+        run: |
+          git config --global user.name "meteonetwork-bot"
+          git config --global user.email "meteonetwork-bot@users.noreply.github.com"
+          for i in $(seq 1 27); do
+            rm -rf uscita-meteonetwork
+            python raccogli_meteonetwork.py uscita-meteonetwork || echo "lettura fallita, riprovo al prossimo giro"
+            if [ -d uscita-meteonetwork ] && [ -n "$(ls -A uscita-meteonetwork 2>/dev/null)" ]; then
+              ( cd uscita-meteonetwork && rm -rf .git && git init -q -b nuovo && git add -A && git commit -qm "Stazioni MeteoNetwork" \
+                && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" \
+                && git push -f -q origin nuovo:dati-meteonetwork ) || echo "pubblicazione fallita"
+            fi
+            [ "$i" = "27" ] || sleep 110
+          done
+      - name: Rilancia il prossimo giro
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run meteonetwork.yml --repo "${{ github.repository }}" || echo "rilancio non riuscito, ci pensa il programma orario"
