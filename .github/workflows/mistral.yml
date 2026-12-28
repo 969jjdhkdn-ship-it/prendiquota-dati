@@ -1,0 +1,53 @@
+name: Stazioni Mistral (Protezione Civile, tutta Italia)
+
+# Prende le stazioni di quasi tutte le regioni italiane (Protezione Civile e
+# reti equivalenti) dalla piattaforma ufficiale Mistral/MeteoHub, licenza
+# CC-BY 4.0. MeteoNetwork resta escluso apposta: arriva gia' separatamente e
+# molto piu' veloce dalla sua API diretta (ogni 2 minuti).
+# I dati reali si aggiornano circa ogni 20 minuti, quindi un giro ogni 18
+# minuti basta; girone lungo che si rilancia da solo, piu' affidabile degli
+# orari stretti di GitHub.
+on:
+  schedule:
+    - cron: '32 * * * *'  # rete di sicurezza, un giro ogni ora
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: mistral
+  cancel-in-progress: false
+
+jobs:
+  mistral:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    env:
+      METEOHUB_USER: ${{ secrets.METEOHUB_USER }}
+      METEOHUB_PASS: ${{ secrets.METEOHUB_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Leggi le stazioni Mistral ogni 18 minuti per circa 54 minuti
+        run: |
+          git config --global user.name "mistral-bot"
+          git config --global user.email "mistral-bot@users.noreply.github.com"
+          for i in 1 2 3; do
+            rm -rf uscita-mistral
+            python raccogli_mistral.py uscita-mistral || echo "lettura fallita, riprovo al prossimo giro"
+            if [ -d uscita-mistral ] && [ -n "$(ls -A uscita-mistral 2>/dev/null)" ]; then
+              ( cd uscita-mistral && rm -rf .git && git init -q -b nuovo && git add -A && git commit -qm "Stazioni Mistral" \
+                && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" \
+                && git push -f -q origin nuovo:dati-mistral ) || echo "pubblicazione fallita"
+            fi
+            [ "$i" = "3" ] || sleep 1080
+          done
+      - name: Rilancia il prossimo giro
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run mistral.yml --repo "${{ github.repository }}" || echo "rilancio non riuscito, ci pensa il programma orario"
