@@ -1,0 +1,25 @@
+{
+  "titolo": "Capodanno d'inverno vero: la neve arriva da nord-ovest",
+  "sigla": "Capodanno 2027",
+  "emesso": "2026-12-31T08:56Z",
+  "scade": "2027-01-02T09:00Z",
+  "firma": "Prendi Quota",
+  "righe": [
+    "Un vasto minimo depressionario atlantico scivola verso il Mediterraneo portando con sé un affondo di aria fredda marittima, con traiettoria più diretta del solito sul settore alpino occidentale. L'ingresso interessa in particolare Valle d'Aosta, alto Piemonte e Trentino-Alto Adige tra il pomeriggio-sera di venerdì 1 gennaio e la notte verso sabato 2.",
+    "Le correnti non avranno comunque l'intensità della replica del 21 novembre 2024: nessuna nevicata estesa fino alle pedemontane, ma un evento più circoscritto. La quota neve scenderà comunque in modo rapido, complice un'aria in ingresso molto secca, che favorisce un ulteriore abbassamento per raffreddamento evaporativo durante la precipitazione.",
+    "Il fronte transita da nord-ovest nel pomeriggio e si rinforza in serata: è tra sera e notte che lo zero termico scende più deciso, fin verso i 600-800 metri su Valle d'Aosta e alto Piemonte. Aosta città si colloca proprio su quella soglia, con le prime ore probabilmente ancora di pioggia o neve mista e un abbassamento successivo che dovrebbe portare la neve anche in centro, con un accumulo stimabile sui 10-20 cm. Salendo in alta valle — Cogne, Valgrisenche — gli accumuli attesi salgono a 20-40 cm e oltre.",
+    { "immagine": 1 },
+    "Analoga dinamica su alto Piemonte, Biellese e Verbano in testa, con 10-30 cm sulle zone prealpine e accumuli più contenuti nei fondovalle veri e propri. Il Varesotto si divide: qualche centimetro verso Campo dei Fiori e il confine svizzero, precipitazioni più scarse e solo fiocchi isolati su Varese città e il basso Varesotto.",
+    { "immagine": 0 },
+    "Il Trentino-Alto Adige è coinvolto a sua volta, soprattutto in quota, con 10-30 cm e oltre sui rilievi attorno alle valli. Nei fondovalle di Trento e Bolzano lo zero termico resta più alto, quindi a prevalere sarà la componente liquida; con l'aria così secca in ingresso, tuttavia, non è da escludere qualche fiocco anche più in basso nelle ore più fredde della notte, favorito dal rovesciamento dell'aria fredda.",
+    { "immagine": 2 },
+    "Sulla pianura piemontese e lombarda la dinamica è opposta: Torino, Vercelli, Novara, Milano restano ai margini del sistema, con aria secca e precipitazioni pressoché assenti.",
+    "In sintesi: evento nevoso concentrato sull'arco alpino occidentale e sul Trentino, quota neve bassa (300-500 metri) sui settori più favoriti, senza raggiungere l'intensità di novembre 2024."
+  ],
+  "immagini": [
+    { "modello": "icch2", "tipo": "neve", "reg": "piemonte", "passo": 48, "didascalia": "Neve accumulata (acqua equivalente) su Piemonte e Valle d'Aosta" },
+    { "modello": "icch2", "tipo": "zero", "reg": "piemonte", "passo": 42, "didascalia": "Quota dello zero termico, sera di venerdì 1 gennaio" },
+    { "modello": "icch2", "tipo": "neve", "reg": "trentino", "passo": 48, "didascalia": "Neve accumulata (acqua equivalente) sul Trentino-Alto Adige" }
+  ],
+  "nota": "Previsione a scopo divulgativo, non sostituisce le fonti ufficiali. Accumuli ed estensione delle nevicate indicativi, da verificare sugli ultimi aggiornamenti dei modelli."
+}
