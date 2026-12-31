@@ -1,0 +1,28 @@
+{
+  "titolo": "Capodanno d'inverno vero: la neve arriva da nord-ovest",
+  "sigla": "Capodanno 2027",
+  "emesso": "2026-12-31T10:02Z",
+  "scade": "2027-01-02T09:00Z",
+  "firma": "Prendi Quota",
+  "righe": [
+    "Un vasto minimo depressionario atlantico scivola verso il Mediterraneo portando con sé un affondo di aria fredda marittima, con traiettoria più diretta del solito sul settore alpino occidentale. L'ingresso interessa in particolare Valle d'Aosta, alto Piemonte e Trentino-Alto Adige tra il pomeriggio-sera di venerdì 1 gennaio e la notte verso sabato 2.",
+    "Le correnti non avranno comunque l'intensità della replica del 21 novembre 2024: nessuna nevicata estesa fino alle pedemontane, ma un evento più circoscritto. La quota neve scenderà comunque in modo rapido, complice un'aria in ingresso molto secca, che favorisce un ulteriore abbassamento per raffreddamento evaporativo durante la precipitazione.",
+    "Le carte ad alta risoluzione di ICON-D2 (run delle 06 UTC di oggi, passo di circa 2 km) restituiscono un quadro più definito rispetto ai modelli a maglia più larga. Tra le 21 e le 23 di venerdì sera lo zero termico scende fin verso 800-1000 metri su Valle d'Aosta, Biellese e Alto Verbano, con l'isoterma di 0°C in transito all'incirca sull'asse Torino-Vercelli; più a sud, sulla pianura, l'aria in quota resta invece più mite.",
+    { "immagine": 1 },
+    "Il limite delle nevicate scende ancora più in basso, fin verso 300-400 metri su gran parte dell'arco alpino occidentale, Biellese e Alto Verbano compresi, complice l'aria secca in ingresso: nello stesso arco orario la soglia tocca anche il fondovalle torinese.",
+    { "immagine": 2 },
+    "Le precipitazioni, però, restano concentrate in modo molto netto sui rilievi, ed è lì che vanno cercati gli accumuli veri: ICON-D2 esclude nevicate degne di nota sulla pianura piemontese, ma con lo zero termico già sotto i 1000 metri tra le 21 e le 23 anche Biella, Verbania e Varese città possono vedere qualche fiocco isolato nelle fasi più fredde, senza che si traduca in accumuli apprezzabili. Su Aosta città si stima un accumulo nevoso in acqua equivalente di circa 20-40 mm (indicativamente 20-30 cm di neve fresca), in aumento verso l'alta valle, dove si superano i 50-75 mm.",
+    { "immagine": 0 },
+    "Sul Trentino-Alto Adige il quadro è simile: le quote montane, Dolomiti e valli laterali in testa, raccolgono accumuli diffusi tra 5 e 30 mm d'acqua equivalente, localmente di più. Trento e Bolzano restano invece fuori dalle nevicate: nei due fondovalle lo zero termico si mantiene tra 1200 e 1800 metri anche tra le 21 e le 23, e le precipitazioni, dove cadono, restano quasi ovunque in forma di pioggia.",
+    { "immagine": 3 },
+    "Sulla pianura piemontese e lombarda la dinamica è opposta: Torino, Vercelli, Novara, Milano restano ai margini del sistema, con aria secca e precipitazioni pressoché assenti.",
+    "In sintesi: il dettaglio di ICON-D2 restringe l'area dove attendersi accumuli di neve rispetto alle prime indicazioni, concentrandoli su Valle d'Aosta e arco alpino occidentale (quota neve fin verso 300-400 metri) e sui rilievi del Trentino-Alto Adige. Biellese, Alto Verbano e Varese città restano ai margini, con qualche fiocco isolato ma senza accumuli apprezzabili, mentre pianura piemontese e fondivalle di Trento e Bolzano restano con ogni probabilità esclusi dalle nevicate."
+  ],
+  "immagini": [
+    { "modello": "icond2", "tipo": "neve", "reg": "piemonte", "passo": 48, "didascalia": "Neve accumulata (acqua equivalente) su Piemonte e Valle d'Aosta" },
+    { "modello": "icond2", "tipo": "zero", "reg": "piemonte", "passo": 36, "didascalia": "Quota dello zero termico, sera di venerdì 1 gennaio" },
+    { "modello": "icond2", "tipo": "limneve", "reg": "piemonte", "passo": 36, "didascalia": "Limite delle nevicate, sera di venerdì 1 gennaio" },
+    { "modello": "icond2", "tipo": "neve", "reg": "trentino", "passo": 48, "didascalia": "Neve accumulata (acqua equivalente) sul Trentino-Alto Adige" }
+  ],
+  "nota": "Previsione a scopo divulgativo, non sostituisce le fonti ufficiali. Accumuli ed estensione delle nevicate indicativi, da verificare sugli ultimi aggiornamenti dei modelli."
+}
