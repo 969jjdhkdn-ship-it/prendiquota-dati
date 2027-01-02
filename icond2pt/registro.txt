@@ -1,0 +1,25 @@
+09:06:47 run 20270102 06Z: parto
+09:06:50   griglia DWD ICON-D2: 542040 punti totali, 131634 nella zona
+09:07:54   scaricati 49 passi in 61 s (errori 0); continui fino a +48 h
+09:07:54   scritti 15 riquadri, passi fino a +48 h
+09:07:56   pubblicato su dati-icond2pt
+09:45:14 run 20270102 09Z: parto
+09:45:21   scaricati 1 passi in 4 s (errori 0); continui fino a +0 h
+09:47:03   scaricati 2 passi in 5 s (errori 0); continui fino a +2 h
+09:48:49   scaricati 6 passi in 10 s (errori 0); continui fino a +8 h
+09:48:49   scritti 15 riquadri, passi fino a +8 h
+09:48:51   pubblicato su dati-icond2pt
+09:51:04   scaricati 5 passi in 28 s (errori 0); continui fino a +13 h
+09:51:04   scritti 15 riquadri, passi fino a +13 h
+09:51:06   pubblicato su dati-icond2pt
+09:52:48   scaricati 4 passi in 5 s (errori 0); continui fino a +17 h
+09:54:30   scaricati 2 passi in 5 s (errori 0); continui fino a +19 h
+09:56:16   scaricati 5 passi in 10 s (errori 0); continui fino a +24 h
+09:56:17   scritti 15 riquadri, passi fino a +24 h
+09:56:19   pubblicato su dati-icond2pt
+09:57:59   scaricati 2 passi in 5 s (errori 0); continui fino a +26 h
+09:59:42   scaricati 4 passi in 5 s (errori 0); continui fino a +30 h
+10:01:23   scaricati 4 passi in 5 s (errori 0); continui fino a +34 h
+10:03:09   scaricati 5 passi in 10 s (errori 0); continui fino a +39 h
+10:04:51   scaricati 2 passi in 5 s (errori 0); continui fino a +41 h
+10:06:38   scaricati 7 passi in 10 s (errori 0); continui fino a +48 h
