@@ -1,0 +1,19 @@
+run 20270102 00Z: parto
+  griglia DWD ICON globale: 2949120 punti totali, 11988 nella zona
+  scaricati 113 passi in 286 s (errori 0); continui fino a +180 h
+  scritti 49 riquadri, passi fino a +180 h
+  pubblicato su dati-icon
+run 20270102 06Z: parto
+  scaricati 3 passi in 6 s (errori 0); continui fino a +2 h
+  scaricati 8 passi in 12 s (errori 0); continui fino a +10 h
+  scaricati 3 passi in 6 s (errori 0); continui fino a +13 h
+  scaricati 4 passi in 7 s (errori 0); continui fino a +17 h
+  scaricati 8 passi in 12 s (errori 0); continui fino a +25 h
+  scritti 49 riquadri, passi fino a +25 h
+  pubblicato su dati-icon
+  scaricati 4 passi in 6 s (errori 0); continui fino a +29 h
+  scaricati 8 passi in 49 s (errori 0); continui fino a +37 h
+  scaricati 8 passi in 13 s (errori 0); continui fino a +45 h
+  scaricati 7 passi in 12 s (errori 0); continui fino a +52 h
+  scaricati 8 passi in 12 s (errori 0); continui fino a +60 h
+  scaricati 4 passi in 6 s (errori 0); continui fino a +64 h
