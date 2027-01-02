@@ -1,0 +1,17 @@
+run 2027010209 passi [3, 6, 9, 12, 15, 18, 21, 24, 27]
+  griglia ICON-D2: 542040 punti totali, 82487 nella zona
+{
+ "emesso": "2027-01-02T10:10Z",
+ "run": "2027010209",
+ "da": "2027-01-02T13:00",
+ "a": "2027-01-03T13:00",
+ "da_txt": "sabato 2 13:00",
+ "a_txt": "domenica 3 13:00",
+ "righe": [
+  "Tempo instabile su gran parte del Nord Italia, con precipitazioni molto abbondanti diffuse, in particolare su Friuli Venezia Giulia, Emilia-Romagna, Veneto e Trentino-Alto Adige.",
+  "La situazione resta mediamente invariata nel corso delle 24 ore (momento più instabile: verso mezzogiorno). Le punte più alte arrivano a circa 53 mm in 24 ore. Sopra i 1100 m circa la precipitazione cade come neve.",
+  "Zero termico attorno a 2000 m, in discesa verso i 1100 m.",
+  "Da segnalare: vento forte, con raffiche fino a 80 km/h (Trieste)."
+ ],
+ "fonte": "DWD ICON-D2"
+}
