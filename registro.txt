@@ -1,0 +1,6 @@
+  run AROME visti: ['2027-01-02T06:00:00Z', '2027-01-02T03:00:00Z', '2027-01-02T00:00:00Z', '2027-01-01T21:00:00Z']
+  run 2027-01-02T06:00:00Z: file continui fino a +42 ore
+run scelto: 2027-01-02T06:00:00Z · ore disponibili: 42
+  Stati: 190 linee, laghi: 6
+compiti: 30, processi: 4
+fatto: 444 immagini in 184 s
