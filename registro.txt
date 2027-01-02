@@ -1,0 +1,40 @@
+ciclo 20270101 18Z: parto
+  scaricati 209 passi in 12 s (errori 0); continui fino a +384 h
+  scritti 49 riquadri, passi fino a +384 h
+  pubblicato su dati-gfs
+ciclo 20270102 00Z: parto
+  scaricati 7 passi in 1 s (errori 0); continui fino a +6 h
+  scaricati 4 passi in 1 s (errori 0); continui fino a +10 h
+  scaricati 3 passi in 1 s (errori 0); continui fino a +13 h
+  scaricati 12 passi in 1 s (errori 0); continui fino a +25 h
+  scritti 49 riquadri, passi fino a +25 h
+  pubblicato su dati-gfs
+  scaricati 5 passi in 1 s (errori 0); continui fino a +30 h
+  scaricati 5 passi in 1 s (errori 0); continui fino a +35 h
+  scaricati 17 passi in 2 s (errori 0); continui fino a +52 h
+  scaricati 25 passi in 2 s (errori 0); continui fino a +77 h
+  scritti 49 riquadri, passi fino a +77 h
+  pubblicato su dati-gfs
+  scaricati 3 passi in 1 s (errori 0); continui fino a +80 h
+  scaricati 10 passi in 1 s (errori 0); continui fino a +90 h
+  scaricati 7 passi in 1 s (errori 0); continui fino a +97 h
+  scaricati 8 passi in 1 s (errori 0); continui fino a +105 h
+  scaricati 28 passi in 2 s (errori 0); continui fino a +159 h
+  scritti 49 riquadri, passi fino a +159 h
+  pubblicato su dati-gfs
+  scaricati 8 passi in 1 s (errori 0); continui fino a +183 h
+  scaricati 3 passi in 1 s (errori 0); continui fino a +192 h
+  scaricati 21 passi in 2 s (errori 0); continui fino a +255 h
+  scritti 49 riquadri, passi fino a +255 h
+  pubblicato su dati-gfs
+  scaricati 3 passi in 1 s (errori 0); continui fino a +264 h
+  scaricati 2 passi in 1 s (errori 0); continui fino a +270 h
+  scaricati 4 passi in 1 s (errori 0); continui fino a +282 h
+  scaricati 1 passi in 1 s (errori 0); continui fino a +285 h
+  scaricati 2 passi in 1 s (errori 0); continui fino a +291 h
+  scaricati 13 passi in 1 s (errori 0); continui fino a +330 h
+  scaricati 2 passi in 1 s (errori 0); continui fino a +336 h
+  scaricati 10 passi in 1 s (errori 0); continui fino a +366 h
+  scaricati 6 passi in 1 s (errori 0); continui fino a +384 h
+  scritti 49 riquadri, passi fino a +384 h
+  pubblicato su dati-gfs
