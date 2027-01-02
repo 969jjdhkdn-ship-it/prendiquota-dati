@@ -1,0 +1,63 @@
+  run temperatura: ['2027010118', '2027010121', '2027010200', '2027010203', '2027010206', '2027010209']
+  run 2027-01-02T09:00:00Z: T_2M continuo fino a +29 ore (30 file)
+  ICON-CH1 run delle 03Z: arriva a +45 ore
+modelli con un run utilizzabile: {'icond2': ('2027-01-02 09Z', 48), 'icch1': ('2027-01-02 09Z', 29), 'icch1b': ('2027-01-02 03Z', 45), 'icon2i': ('2027-01-02 00Z', 72)}
+T0 = 2027-01-02 12Z · chiave: 2027010212|icch1:2027010209,icch1b:2027010203,icon2i:2027010200,icond2:2027010209
+  griglia ICON-D2: 542040 punti totali, 82487 nella zona
+  messaggi delle costanti: [('unknown', -1.0, 50.0), ('ci', 0.0, 1.0), ('cl', 0.0, 1.0), ('lsm', 0.0, 1.0), ('h', -14.646, 4439.979), ('lai', 0.0, 5.0), ('unknown', 0.0, 1.5), ('unknown', 0.0, 0.0), ('recbfas', 0.0, 500.0), ('veg', 0.0, 83.986), ('unknown', 1.0, 9.0), ('sdor', 0.0, 991.125), ('isor', 0.0, 1.0), ('anor', -1.571, 1.571), ('slor', 0.0, 5.583), ('tlon', -0.817, 17.711), ('tlat', 42.028, 50.501)]
+  lat prima della conversione: 42.0279..50.5006, lon -0.8171..17.7107
+  lat 42.028..50.501, lon -0.817..17.711
+  griglia ICON-CH1: 1147980 punti totali, 422125 nella zona
+passi da disegnare: [3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45]
+letture: 54
+  68 messaggi nel file
+  nota (livello None): date dei messaggi non utilizzabili, uso l'ordine
+  livello None: ore lette: 16
+letture riuscite: 54/54 in 71 s
+  fr_cum +3: max 48.8 mm
+  fr_cum +6: max 87.9 mm
+  fr_cum +9: max 123.1 mm
+  fr_cum +12: max 132.3 mm
+  fr_cum +15: max 139.2 mm
+  fr_cum +18: max 145.7 mm
+  fr_cum +21: max 150.2 mm
+  fr_cum +24: max 153.3 mm
+  fr_cum +27: max 161.6 mm
+  fr_cum +30: max 161.8 mm
+  fr_cum +33: max 162.0 mm
+  fr_cum +36: max 162.0 mm
+  fr_cum +39: max 159.1 mm
+  fr_cum +42: max 159.1 mm
+  fr_cum +45: max 159.1 mm
+  fr_p6 +6: max 87.9 mm
+  fr_p6 +9: max 76.9 mm
+  fr_p6 +12: max 48.7 mm
+  fr_p6 +15: max 23.9 mm
+  fr_p6 +18: max 24.0 mm
+  fr_p6 +21: max 23.3 mm
+  fr_p6 +24: max 24.3 mm
+  fr_p6 +27: max 25.8 mm
+  fr_p6 +30: max 25.0 mm
+  fr_p6 +33: max 20.0 mm
+  fr_p6 +36: max 18.9 mm
+  fr_p6 +39: max 9.0 mm
+  fr_p6 +42: max 9.9 mm
+  fr_p6 +45: max 9.2 mm
+  fr_dis +3: max 53.1 mm
+  fr_dis +6: max 74.0 mm
+  fr_dis +9: max 80.3 mm
+  fr_dis +12: max 89.2 mm
+  fr_dis +15: max 89.2 mm
+  fr_dis +18: max 90.5 mm
+  fr_dis +21: max 90.5 mm
+  fr_dis +24: max 90.5 mm
+  fr_dis +27: max 87.5 mm
+  fr_dis +30: max 87.5 mm
+  fr_dis +33: max 87.5 mm
+  fr_dis +36: max 87.5 mm
+  fr_dis +39: max 54.6 mm
+  fr_dis +42: max 54.6 mm
+  fr_dis +45: max 54.6 mm
+  Stati: 190 linee, laghi: 6
+cartine da disegnare: 212
+fatto: 212 immagini in 131 s
